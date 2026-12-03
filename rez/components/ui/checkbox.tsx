@@ -27,10 +27,10 @@ const Checkbox = React.forwardRef<HTMLInputElement, CheckboxProps>(
           checked={checked}
           onChange={handleChange}
           className={cn(
-            "peer h-4 w-4 shrink-0 rounded-sm border-2 border-gray-300 bg-white",
-            "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#5C29A3] focus-visible:ring-offset-2",
+            "peer h-4 w-4 shrink-0 rounded-[2px] border-2 border-border bg-background shadow-[var(--shadow-brutal-sm)]",
+            "focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring focus-visible:ring-offset-2",
             "disabled:cursor-not-allowed disabled:opacity-50",
-            "checked:bg-[#5C29A3] checked:border-[#5C29A3]",
+            "checked:bg-primary checked:border-border",
             "transition-colors",
             className
           )}
