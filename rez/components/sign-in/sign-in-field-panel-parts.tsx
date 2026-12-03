@@ -159,7 +159,7 @@ export function FieldPanelStats({ data }: { data: SignInFieldPanelData }) {
   const animatedData = useAnimatedStats(data);
 
   return (
-    <div className="sign-in-stats-grid grid grid-cols-3 gap-px rounded-xl overflow-hidden mb-10">
+    <div className="sign-in-stats-grid grid grid-cols-3 gap-px rounded-[2px] overflow-hidden mb-10">
       <div className="sign-in-stat-tile sign-in-stat-tile--pink">
         <div className="sign-in-stat-num sign-in-stat-num--pink">
           {animatedData.uniqueRespondents.toLocaleString()}
@@ -197,14 +197,14 @@ export function FieldPanelFeed({ data, compact = false, grow = true }: FieldPane
             {data.latestQuestionText}
           </p>
           <span
-            className={`inline-block shrink-0 mt-1 text-[9px] tracking-wide font-medium px-1.5 py-0.5 rounded ${tag.className}`}
+            className={`inline-block shrink-0 mt-1 text-[9px] tracking-wide font-medium px-1.5 py-0.5 rounded-[2px] ${tag.className}`}
           >
             {tag.label}
           </span>
         </div>
       )}
       <div
-        className={`sign-in-feed-grid rounded-xl border border-sidebar-border bg-sidebar-accent px-[18px] py-4 overflow-hidden ${
+        className={`sign-in-feed-grid rounded-[2px] border-2 border-sidebar-foreground/45 bg-sidebar-accent px-[18px] py-4 overflow-hidden ${
           grow ? 'mb-auto' : ''
         }`}
       >
@@ -249,7 +249,7 @@ export function FieldPanelSetupCue({ compact = false }: { compact?: boolean }) {
         <span className="min-w-0 truncate">Your next steps</span>
       </div>
       <div
-        className={`sign-in-feed-grid w-full rounded-xl overflow-hidden bg-sidebar-accent ${
+        className={`sign-in-feed-grid w-full rounded-[2px] overflow-hidden bg-sidebar-accent ${
           compact ? 'px-4 py-3.5' : 'px-5 py-4'
         }`}
       >

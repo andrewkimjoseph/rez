@@ -231,7 +231,7 @@ export function OrganizationOnboardingClient() {
           </form>
         </Form>
 
-        <div className="flex justify-between mt-[18px] pt-4 border-t border-dashed border-border text-[11px] tabular-nums text-muted-foreground">
+        <div className="flex justify-between mt-[18px] pt-4 border-t-2 border-border text-[11px] tabular-nums text-muted-foreground">
           <span>READY · TODAY</span>
           <span>REZ-ORG-SETUP</span>
         </div>
