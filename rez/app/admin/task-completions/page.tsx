@@ -249,7 +249,7 @@ export default function AdminTaskCompletionsPage() {
         )}
 
         {!isLoadingTasks && sortedTasks.length > 0 && (
-          <div className="bg-white rounded-[2px] border-2 border-border overflow-hidden shadow-[var(--shadow-brutal-sm)]">
+          <div className="min-w-0">
             <Table>
               <TableHeader>
                 <TableRow className="bg-muted/30 hover:bg-muted/30">

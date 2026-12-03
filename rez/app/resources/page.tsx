@@ -90,7 +90,7 @@ export default function Resources() {
       </div>
 
       <Tabs value={activeTab} onValueChange={setActiveTab} className="w-full">
-        <TabsList className="bg-card border-2 border-border p-1 rounded-[2px] h-auto mb-6">
+        <TabsList className="bg-card border-2 border-border p-3 rounded-[2px] h-auto mb-6">
           <TabsTrigger
             value="overview"
             className="data-[state=active]:bg-[#5C29A3] data-[state=active]:text-white data-[state=active]:shadow-[var(--shadow-brutal-sm)] px-4 py-2.5 rounded-md transition-all duration-200 text-sm font-medium"

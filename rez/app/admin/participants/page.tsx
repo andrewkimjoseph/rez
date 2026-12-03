@@ -241,7 +241,7 @@ export default function AdminParticipantsPage() {
         )}
 
         {!isLoadingParticipants && participants.length > 0 && (
-          <div className="bg-white rounded-[2px] border-2 border-border overflow-hidden shadow-[var(--shadow-brutal-sm)]">
+          <div className="min-w-0">
             <Table>
               <TableHeader>
                 <TableRow className="bg-muted/30 hover:bg-muted/30">
@@ -250,7 +250,7 @@ export default function AdminParticipantsPage() {
                   <TableHead className="font-semibold">Email</TableHead>
                   <TableHead className="font-semibold">Display name</TableHead>
                   <TableHead className="font-semibold">Status</TableHead>
-                  <TableHead className="text-right font-semibold w-[100px]">Actions</TableHead>
+                  <TableHead className="text-right font-semibold min-w-[4.5rem]">Actions</TableHead>
                 </TableRow>
               </TableHeader>
               <TableBody>

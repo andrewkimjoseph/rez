@@ -26,7 +26,7 @@ function TabsList({
     <TabsPrimitive.List
       data-slot="tabs-list"
       className={cn(
-        "inline-flex h-auto w-fit items-center justify-center gap-1 rounded-[2px] border-2 border-border bg-secondary p-1",
+        "inline-flex h-auto w-fit items-center justify-center gap-1 rounded-[2px] border-2 border-border bg-secondary p-3",
         className
       )}
       {...props}

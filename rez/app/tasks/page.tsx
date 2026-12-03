@@ -234,7 +234,7 @@ function TasksContent() {
         }}
       >
         <div className="flex justify-center mb-6">
-          <TabsList className="bg-card border-2 border-border p-1 rounded-[2px] h-auto w-fit">
+          <TabsList className="bg-card border-2 border-border p-3 rounded-[2px] h-auto w-fit">
             <TabsTrigger
               value="create"
               className="data-[state=active]:bg-[#5C29A3] data-[state=active]:text-white data-[state=active]:shadow-[var(--shadow-brutal-sm)] px-4 py-2.5 rounded-md transition-all duration-200 text-sm font-medium"
@@ -266,9 +266,7 @@ function TasksContent() {
         </TabsContent>
 
         <TabsContent value="view-tasks" className="mt-0">
-          <div className="enterprise-card bg-card rounded-[2px] border-2 border-border overflow-hidden">
-            <ViewTasks />
-          </div>
+          <ViewTasks />
           <p className="text-sm text-muted-foreground mt-3">
             {tasks.length} task{tasks.length !== 1 ? "s" : ""}
           </p>
