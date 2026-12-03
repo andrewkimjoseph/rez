@@ -90,24 +90,24 @@ export default function Resources() {
       </div>
 
       <Tabs value={activeTab} onValueChange={setActiveTab} className="w-full">
-        <TabsList className="bg-card border border-border/50 p-1 rounded-lg h-auto mb-6">
+        <TabsList className="bg-card border-2 border-border p-1 rounded-[2px] h-auto mb-6">
           <TabsTrigger
             value="overview"
-            className="data-[state=active]:bg-[#5C29A3] data-[state=active]:text-white data-[state=active]:shadow-sm px-4 py-2.5 rounded-md transition-all duration-200 text-sm font-medium"
+            className="data-[state=active]:bg-[#5C29A3] data-[state=active]:text-white data-[state=active]:shadow-[var(--shadow-brutal-sm)] px-4 py-2.5 rounded-md transition-all duration-200 text-sm font-medium"
           >
             <LayoutGrid className="h-4 w-4 mr-2" />
             Overview
           </TabsTrigger>
           <TabsTrigger
             value="guides"
-            className="data-[state=active]:bg-[#5C29A3] data-[state=active]:text-white data-[state=active]:shadow-sm px-4 py-2.5 rounded-md transition-all duration-200 text-sm font-medium"
+            className="data-[state=active]:bg-[#5C29A3] data-[state=active]:text-white data-[state=active]:shadow-[var(--shadow-brutal-sm)] px-4 py-2.5 rounded-md transition-all duration-200 text-sm font-medium"
           >
             <FileText className="h-4 w-4 mr-2" />
             Guides & Reports
           </TabsTrigger>
           <TabsTrigger
             value="articles"
-            className="data-[state=active]:bg-[#5C29A3] data-[state=active]:text-white data-[state=active]:shadow-sm px-4 py-2.5 rounded-md transition-all duration-200 text-sm font-medium"
+            className="data-[state=active]:bg-[#5C29A3] data-[state=active]:text-white data-[state=active]:shadow-[var(--shadow-brutal-sm)] px-4 py-2.5 rounded-md transition-all duration-200 text-sm font-medium"
           >
             <LayoutGrid className="h-4 w-4 mr-2" />
             Articles
@@ -116,7 +116,7 @@ export default function Resources() {
 
         <TabsContent value="overview" className="mt-0 space-y-6">
           {/* Hero Banner */}
-          <div className="enterprise-card rounded-xl overflow-hidden border-0">
+          <div className="enterprise-card rounded-[2px] overflow-hidden">
             <div className="relative w-full h-64 md:h-80">
               <Image
                 src="/resources.jpg"
@@ -143,8 +143,8 @@ export default function Resources() {
               onClick={() => setActiveTab("articles")}
               className="text-left group"
             >
-              <div className="enterprise-card p-5 h-full flex items-start gap-4 border-0 transition-all duration-200 hover:shadow-md hover:border-primary/20">
-                <div className="p-3 rounded-xl bg-primary/10 group-hover:bg-primary/15 transition-colors shrink-0">
+              <div className="enterprise-card p-5 h-full flex items-start gap-4 transition-all duration-200 hover:shadow-[var(--shadow-brutal)] hover:border-primary">
+                <div className="p-3 rounded-[2px] bg-primary/10 group-hover:bg-primary/15 transition-colors shrink-0">
                   <FileText className="h-5 w-5 text-primary" />
                 </div>
                 <div>
@@ -162,8 +162,8 @@ export default function Resources() {
               onClick={() => setActiveTab("guides")}
               className="text-left group"
             >
-              <div className="enterprise-card p-5 h-full flex items-start gap-4 border-0 transition-all duration-200 hover:shadow-md hover:border-primary/20">
-                <div className="p-3 rounded-xl bg-primary/10 group-hover:bg-primary/15 transition-colors shrink-0">
+              <div className="enterprise-card p-5 h-full flex items-start gap-4 transition-all duration-200 hover:shadow-[var(--shadow-brutal)] hover:border-primary">
+                <div className="p-3 rounded-[2px] bg-primary/10 group-hover:bg-primary/15 transition-colors shrink-0">
                   <FileText className="h-5 w-5 text-primary" />
                 </div>
                 <div>

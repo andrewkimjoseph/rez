@@ -41,7 +41,7 @@ export default function PrivacyPolicyPage() {
               alt="Rez Logo"
               width={48}
               height={48}
-              className="rounded-lg"
+              className="rounded-[2px]"
             />
             <div>
               <h1 className="text-4xl font-bold tracking-tight">
@@ -56,7 +56,7 @@ export default function PrivacyPolicyPage() {
 
         {/* Content */}
         <div className="prose prose-slate dark:prose-invert max-w-none">
-          <div className="bg-card rounded-xl border border-border/50 p-8 lg:p-12 shadow-sm space-y-8">
+          <div className="bg-card rounded-[2px] border-2 border-border p-8 lg:p-12 shadow-[var(--shadow-brutal-sm)] space-y-8">
             {/* Introduction */}
             <section>
               <h2 className="text-2xl font-semibold mb-4">1. Introduction</h2>
@@ -300,7 +300,7 @@ export default function PrivacyPolicyPage() {
                 If you have any questions, concerns, or requests regarding this Privacy Policy or our 
                 privacy practices, please contact us at:
               </p>
-              <div className="mt-4 p-4 bg-muted/50 rounded-lg">
+              <div className="mt-4 p-4 bg-muted/50 rounded-[2px]">
                 <p className="text-muted-foreground">
                   <strong>Email:</strong>{" "}
                   <a href="mailto:admin@thecanvassing.xyz" className="text-primary hover:underline">

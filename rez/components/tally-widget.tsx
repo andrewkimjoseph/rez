@@ -50,7 +50,7 @@ export function TallyWidget() {
       {/* Tally Popup Button */}
       <button
         onClick={handleOpenPopup}
-        className="bg-primary text-primary-foreground p-3 rounded-full shadow-lg hover:bg-primary/90 transition-colors"
+        className="border-2 border-border bg-primary text-primary-foreground p-3 rounded-[2px] shadow-[var(--shadow-brutal-sm)] hover:bg-primary/90 active:translate-x-[2px] active:translate-y-[2px] active:shadow-none transition-[transform,box-shadow,background-color]"
         title="Get Support"
       >
         <MessageCircle size={24} />

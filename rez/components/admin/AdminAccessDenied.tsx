@@ -18,7 +18,7 @@ export default function AdminAccessDenied() {
     <div className="min-h-screen flex items-center justify-center p-6">
       <Card className="max-w-md w-full">
         <CardHeader className="text-center">
-          <div className="mx-auto p-3 rounded-full bg-destructive/10 w-fit mb-4">
+          <div className="mx-auto p-3 rounded-[2px] bg-destructive/10 w-fit mb-4">
             <ExclamationTriangleIcon className="h-8 w-8 text-destructive" />
           </div>
           <CardTitle>Access Denied</CardTitle>

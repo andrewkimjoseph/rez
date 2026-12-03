@@ -166,7 +166,7 @@ export default function Dashboard() {
 
         {/* Error State */}
         {error && (
-          <div className="bg-destructive/10 border border-destructive/20 text-destructive px-4 py-3 rounded-lg">
+          <div className="bg-destructive/10 border-2 border-destructive/20 text-destructive px-4 py-3 rounded-[2px]">
             <p className="text-sm font-medium">Error loading data: {error}</p>
           </div>
         )}
@@ -182,7 +182,7 @@ export default function Dashboard() {
               <Card
                 key={stat.title}
                 onClick={handleClick}
-                className={`enterprise-card border border-border/50 ${stat.href ? "transition-all duration-200 hover:shadow-md hover:border-primary/20 cursor-pointer group" : ""}`}
+                className={`enterprise-card border-2 border-border ${stat.href ? "transition-all duration-200 hover:shadow-[var(--shadow-brutal)] hover:border-primary cursor-pointer group" : ""}`}
               >
                 <CardHeader className="flex flex-row items-start justify-between pb-2">
                   <div className="space-y-1">
@@ -193,7 +193,7 @@ export default function Dashboard() {
                       {stat.description}
                     </CardDescription>
                   </div>
-                  <div className={`p-3 rounded-xl ${stat.iconBg} shrink-0 ${stat.href ? "group-hover:scale-105 transition-transform" : ""}`}>
+                  <div className={`p-3 rounded-[2px] ${stat.iconBg} shrink-0 ${stat.href ? "group-hover:scale-105 transition-transform" : ""}`}>
                     <stat.icon className={`h-5 w-5 ${stat.iconColor}`} />
                   </div>
                 </CardHeader>

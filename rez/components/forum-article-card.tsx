@@ -23,12 +23,12 @@ export function ForumArticleCard({
       href={postUrl}
       target="_blank"
       rel="noopener noreferrer"
-      className="block focus:outline-none focus:ring-2 focus:ring-blue-500 rounded-lg"
+      className="block focus:outline-none focus:ring-2 focus:ring-blue-500 rounded-[2px]"
       tabIndex={0}
       aria-label={`Open article: ${title}`}
       style={{ textDecoration: 'none' }}
     >
-      <Card className="overflow-hidden hover:shadow-lg transition-shadow duration-300 p-0 cursor-pointer">
+      <Card className="overflow-hidden hover:shadow-[var(--shadow-brutal-lg)] transition-shadow duration-300 p-0 cursor-pointer">
         <div className="relative w-full h-48">
           <Image
             src={imageUrl}
@@ -38,7 +38,7 @@ export function ForumArticleCard({
             style={{ borderRadius: 0 }}
           />
           <div className="absolute top-3 left-3">
-            <span className="bg-blue-600 text-white px-2 py-1 rounded-full text-xs font-medium">
+            <span className="bg-blue-600 text-white px-2 py-1 rounded-[2px] text-xs font-medium">
               {category}
             </span>
           </div>

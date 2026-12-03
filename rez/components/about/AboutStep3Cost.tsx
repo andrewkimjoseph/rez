@@ -98,7 +98,7 @@ export default function AboutStep3Cost() {
           </div>
         </div>
 
-        <div className="p-3 rounded-lg border border-gray-200 bg-gray-50/50">
+        <div className="p-3 rounded-[2px] border-2 border-border bg-gray-50/50">
           <div className="flex items-center justify-between">
             <div className="flex items-center gap-2">
               <CurrencyDollarIcon className="w-4 h-4 text-green-600" />

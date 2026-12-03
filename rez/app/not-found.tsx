@@ -17,7 +17,7 @@ export default function NotFound() {
 
   return (
     <div className="min-h-[70vh] flex items-center justify-center p-6 md:p-8">
-      <Card className="w-full max-w-md border-border/50 shadow-sm bg-card/95 backdrop-blur-sm">
+      <Card className="w-full max-w-md bg-card">
         <CardHeader className="text-center space-y-2 pb-2">
           <p className="text-6xl font-bold tracking-tight text-primary tabular-nums">
             404

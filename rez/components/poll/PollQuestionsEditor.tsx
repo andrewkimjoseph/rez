@@ -105,7 +105,7 @@ export function PollQuestionsEditor({
         {pollQuestions.map((question, qIndex) => (
           <div
             key={qIndex}
-            className="rounded-lg border border-border/60 bg-muted/20 p-4 space-y-3"
+            className="rounded-[2px] border-2 border-border bg-muted/20 p-4 space-y-3"
           >
             <div className="flex items-center justify-between gap-2">
               <Label className="text-xs font-medium text-muted-foreground">

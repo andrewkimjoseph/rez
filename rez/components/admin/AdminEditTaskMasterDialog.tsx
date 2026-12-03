@@ -136,7 +136,7 @@ export default function AdminEditTaskMasterDialog({
 
         <div className="space-y-6 py-4">
           {/* Profile Preview */}
-          <div className="flex items-center gap-4 p-4 rounded-lg bg-muted/30">
+          <div className="flex items-center gap-4 p-4 rounded-[2px] bg-muted/30">
             <Avatar className="h-14 w-14">
               <AvatarImage src={taskMaster?.profilePictureURI || undefined} />
               <AvatarFallback className="bg-primary/10 text-primary text-lg">
@@ -185,7 +185,7 @@ export default function AdminEditTaskMasterDialog({
           </div>
 
           {/* Super Admin Toggle */}
-          <div className="flex items-center justify-between p-4 rounded-lg border border-amber-500/30 bg-amber-500/5">
+          <div className="flex items-center justify-between p-4 rounded-[2px] border-2 border-amber-500/30 bg-amber-500/5">
             <div className="flex items-start gap-3">
               <ShieldCheckIcon className="h-5 w-5 text-amber-600 mt-0.5" />
               <div>

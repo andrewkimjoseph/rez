@@ -92,7 +92,7 @@ export default function AdminRejectTaskDialog({
 
         <div className="space-y-4 py-4">
           {error && (
-            <div className="flex items-center gap-2 p-3 rounded-lg bg-red-50 border border-red-200 text-red-700">
+            <div className="flex items-center gap-2 p-3 rounded-[2px] bg-red-50 border-2 border-red-200 text-red-700">
               <ExclamationCircleIcon className="w-5 h-5 flex-shrink-0" />
               <span className="text-sm">{error}</span>
             </div>
@@ -102,7 +102,7 @@ export default function AdminRejectTaskDialog({
             {applicableReasons.map((reason) => (
               <div
                 key={reason.id}
-                className="flex items-start space-x-3 p-3 rounded-lg border border-gray-200 hover:bg-gray-50 transition-colors"
+                className="flex items-start space-x-3 p-3 rounded-[2px] border-2 border-border hover:bg-gray-50 transition-colors"
               >
                 <Checkbox
                   id={`reason-${reason.id}`}

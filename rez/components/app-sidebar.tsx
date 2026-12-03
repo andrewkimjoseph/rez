@@ -219,7 +219,7 @@ export function AppSidebar() {
                           <item.icon className="w-[18px] h-[18px]" />
                           {showBadge && (
                             <span
-                              className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 h-4 min-w-4 px-1 flex items-center justify-center bg-red-500 text-white text-[9px] font-semibold rounded-full hidden group-data-[collapsible=icon]:flex"
+                              className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 h-4 min-w-4 px-1 flex items-center justify-center bg-red-500 text-white text-[9px] font-semibold rounded-[2px] hidden group-data-[collapsible=icon]:flex"
                               aria-label={`${rejectedTasksCount} rejected`}
                             >
                               {rejectedTasksCount > 9 ? '9+' : rejectedTasksCount}
@@ -228,7 +228,7 @@ export function AppSidebar() {
                         </span>
                         <span className="font-medium group-data-[collapsible=icon]:hidden">{item.title}</span>
                         {showBadge && (
-                          <Badge className="ml-2 h-5 min-w-5 px-1.5 flex items-center justify-center bg-red-500 text-white text-[10px] font-semibold rounded-full group-data-[collapsible=icon]:hidden">
+                          <Badge className="ml-2 h-5 min-w-5 px-1.5 flex items-center justify-center bg-red-500 text-white text-[10px] font-semibold rounded-[2px] group-data-[collapsible=icon]:hidden">
                             {rejectedTasksCount > 9 ? '9+' : rejectedTasksCount}
                           </Badge>
                         )}
@@ -294,7 +294,7 @@ export function AppSidebar() {
                               <item.icon className="w-[18px] h-[18px] text-amber-600" />
                               {showBadge && (
                                 <span
-                                  className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 h-4 min-w-4 px-1 flex items-center justify-center bg-amber-500 text-white text-[9px] font-semibold rounded-full hidden group-data-[collapsible=icon]:flex"
+                                  className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 h-4 min-w-4 px-1 flex items-center justify-center bg-amber-500 text-white text-[9px] font-semibold rounded-[2px] hidden group-data-[collapsible=icon]:flex"
                                   aria-label={`${pendingTasksCount} pending review`}
                                 >
                                   {pendingTasksCount > 9 ? '9+' : pendingTasksCount}
@@ -303,7 +303,7 @@ export function AppSidebar() {
                             </span>
                             <span className="font-medium group-data-[collapsible=icon]:hidden">{item.title}</span>
                             {showBadge && (
-                              <Badge className="ml-2 h-5 min-w-5 px-1.5 flex items-center justify-center bg-amber-500 text-white text-[10px] font-semibold rounded-full group-data-[collapsible=icon]:hidden">
+                              <Badge className="ml-2 h-5 min-w-5 px-1.5 flex items-center justify-center bg-amber-500 text-white text-[10px] font-semibold rounded-[2px] group-data-[collapsible=icon]:hidden">
                                 {pendingTasksCount > 9 ? '9+' : pendingTasksCount}
                               </Badge>
                             )}

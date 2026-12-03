@@ -19,7 +19,7 @@ const chartConfig = {
 
 export default function GenderDistribution() {
   return (
-    <ChartContainer config={chartConfig} className="bg-white rounded-lg border p-6">
+    <ChartContainer config={chartConfig} className="bg-white rounded-[2px] border p-6">
       <>
         <h3 className="font-semibold mb-4">Gender Distribution</h3>
         <PieChart width={350} height={250}>

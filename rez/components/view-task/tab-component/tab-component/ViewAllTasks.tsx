@@ -44,7 +44,7 @@ export default function ViewTasks() {
     (type && TASK_TYPE_LABELS[type]) || type || "—";
 
   const getReviewStatusDisplay = (status: string | null | undefined) => {
-    const dotClass = "w-2 h-2 rounded-full shrink-0";
+    const dotClass = "w-2 h-2 rounded-[2px] shrink-0";
     switch (status) {
       case "pending":
         return (
@@ -143,7 +143,7 @@ export default function ViewTasks() {
   if (error) {
     return (
       <div className="flex flex-col items-center justify-center py-16 px-4">
-        <div className="p-3 rounded-full bg-destructive/10 mb-3">
+        <div className="p-3 rounded-[2px] bg-destructive/10 mb-3">
           <XCircleIcon className="h-6 w-6 text-destructive" />
         </div>
         <p className="text-destructive font-medium">Error loading tasks</p>

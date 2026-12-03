@@ -74,7 +74,7 @@ function Calendar({
           defaultClassNames.dropdowns
         ),
         dropdown_root: cn(
-          "relative has-focus:border-ring border border-input shadow-xs has-focus:ring-ring/50 has-focus:ring-[3px] rounded-md",
+          "relative has-focus:border-ring border-2 border-border shadow-[var(--shadow-brutal-sm)] has-focus:shadow-[var(--shadow-brutal)] rounded-[2px]",
           defaultClassNames.dropdown_root
         ),
         dropdown: cn(

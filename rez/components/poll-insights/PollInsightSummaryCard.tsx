@@ -24,11 +24,11 @@ export function PollInsightSummaryCard({ poll }: PollInsightSummaryCardProps) {
   return (
     <Link
       href={`/insights/${poll.taskId}`}
-      className="group flex flex-col h-full enterprise-card rounded-lg border border-border/50 bg-card p-5 transition-all duration-200 hover:border-[#5C29A3]/40 hover:shadow-md"
+      className="group flex flex-col h-full enterprise-card rounded-[2px] border-2 border-border bg-card p-5 transition-all duration-200 hover:border-[#5C29A3]/40 hover:shadow-[var(--shadow-brutal)]"
     >
       <div className="flex items-center justify-between gap-3 mb-3">
         <div className="flex items-center gap-2 min-w-0">
-          <div className="p-2 rounded-lg bg-[#5C29A3]/10 shrink-0 group-hover:scale-105 transition-transform">
+          <div className="p-2 rounded-[2px] bg-[#5C29A3]/10 shrink-0 group-hover:scale-105 transition-transform">
             <ChartBarIcon className="w-4 h-4 text-[#5C29A3]" />
           </div>
           <Badge variant="secondary" className="text-[10px] px-2 py-0.5 font-medium">
@@ -75,9 +75,9 @@ export function PollInsightSummaryCard({ poll }: PollInsightSummaryCardProps) {
             </span>
           )}
         </div>
-        <div className="h-2.5 rounded-full bg-muted/50 overflow-hidden">
+        <div className="h-2.5 rounded-[2px] bg-muted/50 overflow-hidden">
           <div
-            className="h-full rounded-full bg-[#5C29A3] transition-all duration-500 ease-out"
+            className="h-full rounded-[2px] bg-[#5C29A3] transition-all duration-500 ease-out"
             style={{ width: `${progressWidth}%` }}
           />
         </div>
@@ -92,10 +92,10 @@ export function PollInsightSummaryCard({ poll }: PollInsightSummaryCardProps) {
 
 export function PollInsightSummaryCardSkeleton() {
   return (
-    <div className="enterprise-card rounded-lg border border-border/50 bg-card p-5 flex flex-col h-full">
+    <div className="enterprise-card rounded-[2px] border-2 border-border bg-card p-5 flex flex-col h-full">
       <div className="flex items-center justify-between gap-3 mb-3">
         <div className="flex items-center gap-2">
-          <div className="h-8 w-8 rounded-lg bg-accent animate-pulse" />
+          <div className="h-8 w-8 rounded-[2px] bg-accent animate-pulse" />
           <div className="h-5 w-20 rounded-md bg-accent animate-pulse" />
         </div>
         <div className="h-5 w-12 rounded-md bg-accent animate-pulse" />
@@ -105,7 +105,7 @@ export function PollInsightSummaryCardSkeleton() {
       <div className="h-4 w-2/3 rounded-md bg-accent animate-pulse mt-1" />
       <div className="mt-4 space-y-2">
         <div className="h-4 w-1/2 rounded-md bg-accent animate-pulse" />
-        <div className="h-2.5 w-full rounded-full bg-accent animate-pulse" />
+        <div className="h-2.5 w-full rounded-[2px] bg-accent animate-pulse" />
       </div>
     </div>
   );

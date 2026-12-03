@@ -217,7 +217,7 @@ export default function AdminParticipantsPage() {
         </div>
 
         {error && (
-          <div className="bg-destructive/10 border border-destructive/20 text-destructive px-4 py-3 rounded-lg">
+          <div className="bg-destructive/10 border-2 border-destructive/20 text-destructive px-4 py-3 rounded-[2px]">
             <p className="text-sm font-medium">Error: {error}</p>
           </div>
         )}
@@ -231,7 +231,7 @@ export default function AdminParticipantsPage() {
 
         {!isLoadingParticipants && participants.length === 0 && (
           <div className="flex flex-col items-center justify-center py-16">
-            <div className="p-3 rounded-full bg-muted mb-3">
+            <div className="p-3 rounded-[2px] bg-muted mb-3">
               <XCircleIcon className="h-6 w-6 text-muted-foreground" />
             </div>
             <p className="font-medium text-foreground">
@@ -241,7 +241,7 @@ export default function AdminParticipantsPage() {
         )}
 
         {!isLoadingParticipants && participants.length > 0 && (
-          <div className="bg-white rounded-lg border border-border/50 overflow-hidden shadow-sm">
+          <div className="bg-white rounded-[2px] border-2 border-border overflow-hidden shadow-[var(--shadow-brutal-sm)]">
             <Table>
               <TableHeader>
                 <TableRow className="bg-muted/30 hover:bg-muted/30">

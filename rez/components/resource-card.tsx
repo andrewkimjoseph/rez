@@ -14,7 +14,7 @@ interface ResourceCardProps {
 
 export function ResourceCard({ resource, onDownload, isLoading }: ResourceCardProps) {
   return (
-    <div className="group enterprise-card rounded-xl overflow-hidden border border-border/50 transition-all duration-200 hover:shadow-md hover:border-primary/20 flex flex-col h-full">
+    <div className="group enterprise-card rounded-[2px] overflow-hidden border-2 border-border transition-all duration-200 hover:shadow-[var(--shadow-brutal)] hover:border-primary flex flex-col h-full">
       <div className="relative aspect-[2/1] bg-muted/50 shrink-0">
         <Image
           src={resource.imageUrl}
@@ -23,11 +23,11 @@ export function ResourceCard({ resource, onDownload, isLoading }: ResourceCardPr
           className="object-cover transition-transform duration-200 group-hover:scale-[1.02]"
         />
         <div className="absolute top-2 left-2 flex flex-wrap gap-1">
-          <Badge variant="secondary" className="text-[10px] px-2 py-0.5 font-medium bg-background/90 backdrop-blur-sm">
+          <Badge variant="secondary" className="text-[10px] px-2 py-0.5 font-medium bg-background">
             {resource.type}
           </Badge>
           {resource.numberOfPages > 0 && (
-            <Badge variant="outline" className="text-[10px] px-2 py-0.5 font-medium bg-background/90 backdrop-blur-sm border-white/30">
+            <Badge variant="outline" className="text-[10px] px-2 py-0.5 font-medium bg-background">
               {resource.numberOfPages} pages
             </Badge>
           )}

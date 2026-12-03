@@ -48,7 +48,7 @@ export default function InsightsPage() {
       </div>
 
       {refreshError && (
-        <p className="text-sm text-amber-700 bg-amber-50 border border-amber-200/80 rounded-lg px-3 py-2 mb-4">
+        <p className="text-sm text-amber-700 bg-amber-50 border-2 border-amber-200/80 rounded-[2px] px-3 py-2 mb-4">
           Couldn&apos;t refresh — showing last updated data.
         </p>
       )}
@@ -66,7 +66,7 @@ export default function InsightsPage() {
       )}
 
       {!isLoading && !error && polls && polls.length === 0 && (
-        <div className="enterprise-card rounded-lg border border-border/50 bg-card p-8">
+        <div className="enterprise-card rounded-[2px] border-2 border-border bg-card p-8">
           <p className="text-muted-foreground">
             No poll insights available for your account yet.
           </p>

@@ -210,7 +210,7 @@ export default function CompletionAnswersPanel({
         <div className="bg-gradient-to-br from-[#EFECFD] via-[#F8F6FF] to-white px-6 pt-6 pb-5 border-b border-[#5C29A3]/10">
           <SheetHeader className="space-y-3 text-left">
             <div className="flex items-start gap-3">
-              <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#5C29A3]/10 text-[#5C29A3]">
+              <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-[2px] bg-[#5C29A3]/10 text-[#5C29A3]">
                 <ClipboardDocumentListIcon className="h-5 w-5" />
               </div>
               <div className="min-w-0 flex-1">
@@ -231,7 +231,7 @@ export default function CompletionAnswersPanel({
         </div>
 
         {completion && (
-          <div className="mx-6 mt-5 rounded-xl border border-[#5C29A3]/15 bg-[#FAFAFE] p-4 space-y-3.5">
+          <div className="mx-6 mt-5 rounded-[2px] border-2 border-[#5C29A3]/15 bg-[#FAFAFE] p-4 space-y-3.5">
             <div className="flex items-start gap-3">
               <UserCircleIcon className="h-5 w-5 shrink-0 text-[#5C29A3]/70 mt-0.5" />
               <div className="min-w-0">
@@ -321,14 +321,14 @@ export default function CompletionAnswersPanel({
         <div className="px-6 py-5">
           {isLoading ? (
             <div className="flex flex-col items-center justify-center py-14">
-              <div className="flex h-12 w-12 items-center justify-center rounded-full bg-[#EFECFD] mb-4">
+              <div className="flex h-12 w-12 items-center justify-center rounded-[2px] bg-[#EFECFD] mb-4">
                 <ArrowPathIcon className="h-6 w-6 animate-spin text-[#5C29A3]" />
               </div>
               <p className="text-sm font-medium text-foreground">Loading answers</p>
               <p className="text-xs text-muted-foreground mt-1">Fetching from Insights…</p>
             </div>
           ) : error ? (
-            <div className="rounded-xl border border-destructive/20 bg-destructive/5 p-4">
+            <div className="rounded-[2px] border-2 border-destructive/20 bg-destructive/5 p-4">
               <p className="text-sm text-destructive">{error}</p>
             </div>
           ) : data?.answers.length ? (
@@ -339,12 +339,12 @@ export default function CompletionAnswersPanel({
               {data.answers.map((answer, index) => (
                 <div
                   key={answer.questionId}
-                  className="relative overflow-hidden rounded-xl border border-[#5C29A3]/12 bg-white shadow-sm"
+                  className="relative overflow-hidden rounded-[2px] border-2 border-[#5C29A3]/12 bg-white shadow-[var(--shadow-brutal-sm)]"
                 >
                   <div className="absolute left-0 top-0 bottom-0 w-1 bg-[#5C29A3]" />
                   <div className="p-4 pl-5 space-y-3">
                     <div className="flex items-center gap-2">
-                      <span className="inline-flex h-6 min-w-6 items-center justify-center rounded-full bg-[#EFECFD] px-2 text-xs font-semibold text-[#5C29A3]">
+                      <span className="inline-flex h-6 min-w-6 items-center justify-center rounded-[2px] bg-[#EFECFD] px-2 text-xs font-semibold text-[#5C29A3]">
                         {index + 1}
                       </span>
                       <p className="text-[11px] font-medium uppercase tracking-wide text-muted-foreground">
@@ -354,7 +354,7 @@ export default function CompletionAnswersPanel({
                     <p className="text-sm font-medium text-foreground leading-relaxed">
                       {answer.questionText}
                     </p>
-                    <div className="flex items-start gap-2 rounded-lg bg-[#EFECFD]/60 px-3 py-2.5">
+                    <div className="flex items-start gap-2 rounded-[2px] bg-[#EFECFD]/60 px-3 py-2.5">
                       <CheckCircleIcon className="h-4 w-4 shrink-0 text-[#5C29A3] mt-0.5" />
                       <p className="text-sm text-[#5C29A3] font-medium leading-snug">
                         {answer.optionText}
@@ -366,7 +366,7 @@ export default function CompletionAnswersPanel({
             </div>
           ) : (
             <div className="flex flex-col items-center justify-center py-14 text-center">
-              <div className="flex h-12 w-12 items-center justify-center rounded-full bg-muted mb-4">
+              <div className="flex h-12 w-12 items-center justify-center rounded-[2px] bg-muted mb-4">
                 <ClipboardDocumentListIcon className="h-6 w-6 text-muted-foreground" />
               </div>
               <p className="text-sm font-medium text-foreground">No answers found</p>
