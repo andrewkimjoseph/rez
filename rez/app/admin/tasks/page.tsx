@@ -670,7 +670,7 @@ export default function AdminTasksPage() {
 
         {/* Tasks Table */}
         {!isLoadingTasks && sortedTasks.length > 0 && (
-          <div className="bg-white rounded-[2px] border-2 border-border overflow-hidden shadow-[var(--shadow-brutal-sm)]">
+          <div className="min-w-0">
             <Table>
               <TableHeader>
                 <TableRow className="bg-muted/30 hover:bg-muted/30">
@@ -684,7 +684,7 @@ export default function AdminTasksPage() {
                   <TableHead className="text-right font-semibold">Reward</TableHead>
                   <TableHead className="font-semibold w-[100px]">Created</TableHead>
                   <TableHead className="font-semibold w-[100px]">Expires on</TableHead>
-                  <TableHead className="w-[100px] text-center font-semibold">Actions</TableHead>
+                  <TableHead className="min-w-[4.5rem] text-center font-semibold">Actions</TableHead>
                 </TableRow>
               </TableHeader>
               <TableBody>

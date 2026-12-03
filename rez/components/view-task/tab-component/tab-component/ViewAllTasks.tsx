@@ -162,8 +162,7 @@ export default function ViewTasks() {
   }
 
   return (
-    <div className="overflow-x-auto">
-      <Table>
+    <Table>
         <TableHeader>
           <TableRow className="bg-muted/40 hover:bg-muted/40 border-b">
             <TableHead className="font-medium w-[44px] text-center">#</TableHead>
@@ -173,7 +172,7 @@ export default function ViewTasks() {
             <TableHead className="font-medium w-[90px]">Live</TableHead>
             <TableHead className="text-right font-medium w-[72px]">Done</TableHead>
             <TableHead className="font-medium w-[100px]">Created</TableHead>
-            <TableHead className="text-right font-medium w-[140px]">Actions</TableHead>
+            <TableHead className="text-right font-medium min-w-[11rem]">Actions</TableHead>
           </TableRow>
         </TableHeader>
         <TableBody>
@@ -236,8 +235,8 @@ export default function ViewTasks() {
               <TableCell className="text-sm text-muted-foreground whitespace-nowrap">
                 {formatTaskTimestamp(task.timeCreated)}
               </TableCell>
-              <TableCell className="text-right">
-                <div className="flex items-center justify-end gap-1.5">
+              <TableCell className="text-right whitespace-normal">
+                <div className="flex items-center justify-end gap-2">
                   {task.type === "answerPoll" && task.id && (
                     <Link href={`/insights/${task.id}`}>
                       <Button variant="ghost" size="sm" className="h-8 px-2.5 text-xs gap-1">
@@ -271,6 +270,5 @@ export default function ViewTasks() {
           ))}
         </TableBody>
       </Table>
-    </div>
   );
 }

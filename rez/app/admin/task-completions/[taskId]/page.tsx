@@ -1013,7 +1013,7 @@ export default function AdminTaskCompletionsDetailPage() {
         )}
 
         {!isLoadingCompletions && taskCompletions.length > 0 && filteredCompletions.length > 0 && (
-          <div className="bg-white rounded-[2px] border-2 border-border overflow-hidden shadow-[var(--shadow-brutal-sm)]">
+          <div className="min-w-0">
             <div className="overflow-x-auto" style={{ scrollbarGutter: 'stable' }}>
               <div className="min-w-max">
                 <Table className="w-full">
@@ -1031,7 +1031,7 @@ export default function AdminTaskCompletionsDetailPage() {
                   <TableHead className="font-semibold">Claimed</TableHead>
                   <TableHead className="font-semibold">Completed at</TableHead>
                   <TableHead className="font-semibold">Can Claim</TableHead>
-                  <TableHead className="text-right font-semibold">Actions</TableHead>
+                  <TableHead className="text-right font-semibold min-w-[4.5rem]">Actions</TableHead>
                 </TableRow>
               </TableHeader>
               <TableBody>
