@@ -74,7 +74,7 @@ export function AppNavbar() {
   };
 
   return (
-    <header className="sticky top-0 z-50 w-full border-b border-border/40 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
+    <header className="sticky top-0 z-50 w-full border-b-2 border-border bg-background">
       <div className="flex h-16 items-center justify-between px-4 md:px-6">
         {/* Left side */}
         <div className="flex items-center gap-4">
@@ -98,9 +98,9 @@ export function AppNavbar() {
             <DropdownMenuTrigger asChild>
               <Button 
                 variant="ghost" 
-                className="relative h-10 gap-2 rounded-lg pl-2 pr-3 hover:bg-accent"
+                className="relative h-10 gap-2 rounded-[2px] border-2 border-border pl-2 pr-3 shadow-[var(--shadow-brutal-sm)] hover:bg-accent"
               >
-                <Avatar className="h-8 w-8 border border-border">
+                <Avatar className="h-8 w-8 rounded-[2px] border-2 border-border">
                   <AvatarImage 
                     src={user?.profilePictureURI && user.profilePictureURI.trim() !== "" 
                       ? user.profilePictureURI 
@@ -108,7 +108,7 @@ export function AppNavbar() {
                     } 
                     alt={user?.name || "User"}
                   />
-                  <AvatarFallback className="bg-primary/10 text-primary text-xs font-medium">
+                  <AvatarFallback className="rounded-[2px] bg-primary/10 text-primary text-xs font-medium">
                     {getInitials(user?.name)}
                   </AvatarFallback>
                 </Avatar>
@@ -158,6 +158,7 @@ export function AppNavbar() {
           </DropdownMenu>
         </div>
       </div>
+      <div className="brand-band" aria-hidden="true" />
     </header>
   );
 }

@@ -181,7 +181,7 @@ export function AppSidebar() {
             <TooltipTrigger asChild>
               <Link href="/tasks" className="block w-full min-w-0 group-data-[collapsible=icon]:w-auto" onClick={() => sidebarCreateTaskClicked()}>
                 <Button
-                  className="w-full rez-gradient hover:opacity-90 text-white font-semibold shadow-md hover:shadow-lg transition-all duration-200 h-11 text-base group-data-[collapsible=icon]:w-8 group-data-[collapsible=icon]:h-8 group-data-[collapsible=icon]:min-w-8 group-data-[collapsible=icon]:p-0 group-data-[collapsible=icon]:shadow-none group-data-[collapsible=icon]:justify-center"
+                  className="w-full rez-gradient hover:opacity-90 text-white font-semibold border-2 border-border shadow-[var(--shadow-brutal-sm)] h-11 text-base group-data-[collapsible=icon]:w-8 group-data-[collapsible=icon]:h-8 group-data-[collapsible=icon]:min-w-8 group-data-[collapsible=icon]:p-0 group-data-[collapsible=icon]:shadow-none group-data-[collapsible=icon]:justify-center"
                   size="lg"
                 >
                   <PlusIcon className="w-5 h-5 group-data-[collapsible=icon]:w-4 group-data-[collapsible=icon]:h-4" />
@@ -212,7 +212,7 @@ export function AppSidebar() {
                       asChild
                       tooltip={item.title}
                       isActive={isActive(item.url)}
-                      className="h-10 px-3 rounded-lg transition-all duration-200 hover:bg-sidebar-accent data-[active=true]:rez-gradient data-[active=true]:text-white data-[active=true]:shadow-sm group-data-[collapsible=icon]:justify-center"
+                      className="h-10 px-3 rounded-[2px] transition-colors hover:bg-sidebar-accent data-[active=true]:rez-gradient data-[active=true]:text-white data-[active=true]:border-2 data-[active=true]:border-white/80 data-[active=true]:shadow-[var(--shadow-brutal-sm)] group-data-[collapsible=icon]:justify-center"
                     >
                       <Link href={item.url}>
                         <span className="relative shrink-0 flex items-center justify-center">
@@ -256,7 +256,7 @@ export function AppSidebar() {
                     asChild
                     tooltip={item.title}
                     isActive={isActive(item.url)}
-                    className="h-10 px-3 rounded-lg transition-all duration-200 hover:bg-sidebar-accent data-[active=true]:rez-gradient data-[active=true]:text-white data-[active=true]:shadow-sm group-data-[collapsible=icon]:justify-center"
+                    className="h-10 px-3 rounded-[2px] transition-colors hover:bg-sidebar-accent data-[active=true]:rez-gradient data-[active=true]:text-white data-[active=true]:border-2 data-[active=true]:border-white/80 data-[active=true]:shadow-[var(--shadow-brutal-sm)] group-data-[collapsible=icon]:justify-center"
                   >
                     <Link href={item.url}>
                       <item.icon className="w-[18px] h-[18px] shrink-0" />
@@ -287,7 +287,7 @@ export function AppSidebar() {
                           asChild
                           tooltip={item.title}
                           isActive={isActive(item.url)}
-                          className="h-10 px-3 rounded-lg transition-all duration-200 hover:bg-amber-500/10 data-[active=true]:bg-amber-500/20 data-[active=true]:text-amber-700 group-data-[collapsible=icon]:justify-center"
+                          className="h-10 px-3 rounded-[2px] transition-colors hover:bg-amber-500/10 data-[active=true]:bg-amber-500/20 data-[active=true]:text-amber-700 data-[active=true]:border-2 data-[active=true]:border-amber-700/70 data-[active=true]:shadow-[var(--shadow-brutal-sm)] group-data-[collapsible=icon]:justify-center"
                         >
                           <Link href={item.url} onClick={() => adminDashboardClicked()}>
                             <span className="relative shrink-0 flex items-center justify-center">
@@ -329,7 +329,7 @@ export function AppSidebar() {
                 asChild
                 tooltip={item.title}
                 isActive={isActive(item.url)}
-                className="h-10 px-3 rounded-lg transition-all duration-200 hover:bg-sidebar-accent group-data-[collapsible=icon]:justify-center"
+                className="h-10 px-3 rounded-[2px] transition-colors hover:bg-sidebar-accent group-data-[collapsible=icon]:justify-center"
               >
                 <Link href={item.url}>
                   {item.iconElement}
@@ -347,7 +347,7 @@ export function AppSidebar() {
                 asChild
                 tooltip={item.title}
                 isActive={isActive(item.url)}
-                className="h-10 px-3 rounded-lg transition-all duration-200 hover:bg-sidebar-accent group-data-[collapsible=icon]:justify-center"
+                className="h-10 px-3 rounded-[2px] transition-colors hover:bg-sidebar-accent group-data-[collapsible=icon]:justify-center"
               >
                 <Link href={item.url}>
                   <item.icon className="w-[18px] h-[18px] shrink-0 opacity-60" />
