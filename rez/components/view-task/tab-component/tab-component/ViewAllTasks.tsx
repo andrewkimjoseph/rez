@@ -176,7 +176,14 @@ export default function ViewTasks() {
           </TableRow>
         </TableHeader>
         <TableBody>
-          {sortedTasks.map((task, index) => (
+          {sortedTasks.map((task, index) => {
+            const showInsights = task.type === "answerPoll" && !!task.id;
+            const showPollEdit =
+              task.type === "answerPoll" && task.reviewStatus !== "rejected" && !!task.id;
+            const showRejectedEdit = task.reviewStatus === "rejected" && !!task.id;
+            const hasAnyAction = showInsights || showPollEdit || showRejectedEdit;
+
+            return (
             <TableRow key={task.id} className="hover:bg-muted/30">
               <TableCell className="text-muted-foreground text-center text-sm tabular-nums w-[44px]">
                 {index + 1}
@@ -237,7 +244,7 @@ export default function ViewTasks() {
               </TableCell>
               <TableCell className="text-right whitespace-normal">
                 <div className="flex items-center justify-end gap-2">
-                  {task.type === "answerPoll" && task.id && (
+                  {showInsights && (
                     <Link href={`/insights/${task.id}`}>
                       <Button variant="ghost" size="sm" className="h-8 px-2.5 text-xs gap-1">
                         <ChartBarIcon className="h-3.5 w-3.5" />
@@ -245,7 +252,7 @@ export default function ViewTasks() {
                       </Button>
                     </Link>
                   )}
-                  {task.type === "answerPoll" && task.reviewStatus !== "rejected" && task.id && (
+                  {showPollEdit && (
                     <Link href={`/tasks/edit/${task.id}?focus=poll`}>
                       <Button variant="ghost" size="sm" className="h-8 px-2.5 text-xs gap-1">
                         <PencilSquareIcon className="h-3.5 w-3.5" />
@@ -253,7 +260,7 @@ export default function ViewTasks() {
                       </Button>
                     </Link>
                   )}
-                  {task.reviewStatus === "rejected" && task.id && (
+                  {showRejectedEdit && (
                     <Link
                       href={`/tasks/edit/${task.id}`}
                       onClick={() => rejectedTaskEditClicked({ task_id: task.id })}
@@ -264,10 +271,14 @@ export default function ViewTasks() {
                       </Button>
                     </Link>
                   )}
+                  {!hasAnyAction && (
+                    <span className="text-sm text-muted-foreground">—</span>
+                  )}
                 </div>
               </TableCell>
             </TableRow>
-          ))}
+            );
+          })}
         </TableBody>
       </Table>
   );

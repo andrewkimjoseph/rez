@@ -188,11 +188,7 @@ function TasksContent() {
       )}
 
       {/* Header */}
-      <div
-        className={`flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 mb-6 ${
-          selectedTab === "view-tasks" ? "" : "page-column-narrow"
-        }`}
-      >
+      <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 mb-6">
         <div className="text-center sm:text-left">
           <h1 className="text-2xl md:text-3xl font-semibold text-foreground tracking-tight">
             {getTitle()}
@@ -258,10 +254,8 @@ function TasksContent() {
         </div>
 
         <TabsContent value="create" className="mt-0">
-          <div className="page-column-narrow">
-            <div className="enterprise-card bg-card rounded-[2px] border-2 border-border p-6">
-              <NewTask />
-            </div>
+          <div className="enterprise-card bg-card rounded-[2px] border-2 border-border p-6">
+            <NewTask />
           </div>
         </TabsContent>
 

@@ -104,11 +104,13 @@ const legalItems = [
     title: "Terms",
     url: "/terms-of-service",
     icon: DocumentTextIcon,
+    external: true,
   },
   {
     title: "Privacy",
     url: "/privacy-policy",
     icon: ShieldCheckIcon,
+    external: true,
   },
 ];
 
@@ -349,7 +351,12 @@ export function AppSidebar() {
                 isActive={isActive(item.url)}
                 className="h-10 px-3 rounded-[2px] transition-colors hover:bg-sidebar-accent group-data-[collapsible=icon]:justify-center"
               >
-                <Link href={item.url}>
+                <Link
+                  href={item.url}
+                  {...("external" in item && item.external
+                    ? { target: "_blank", rel: "noopener noreferrer" }
+                    : {})}
+                >
                   <item.icon className="w-[18px] h-[18px] shrink-0 opacity-60" />
                   <span className="font-medium text-sidebar-foreground/70 text-sm group-data-[collapsible=icon]:hidden">{item.title}</span>
                 </Link>
