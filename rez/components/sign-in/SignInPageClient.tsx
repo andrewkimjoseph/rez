@@ -349,7 +349,7 @@ export function SignInPageClient() {
           type="button"
           onClick={handleGoogleSignIn}
           disabled={loading}
-          className="w-full flex items-center justify-center gap-2.5 bg-card text-foreground border border-border rounded-[9px] px-4 py-3 text-sm font-medium transition-colors hover:bg-background disabled:opacity-60 disabled:cursor-not-allowed"
+          className="w-full flex items-center justify-center gap-2.5 bg-card text-foreground border-2 border-border rounded-[2px] px-4 py-3 text-sm font-medium shadow-[var(--shadow-brutal-sm)] transition-[transform,box-shadow,background-color] hover:bg-background active:translate-x-[2px] active:translate-y-[2px] active:shadow-none disabled:opacity-60 disabled:cursor-not-allowed disabled:active:translate-x-0 disabled:active:translate-y-0"
         >
           {loading ? (
             <>
@@ -368,7 +368,7 @@ export function SignInPageClient() {
           <p className="mt-4 text-sm text-destructive text-center">{error}</p>
         )}
 
-        <div className="flex justify-between mt-[18px] pt-4 border-t border-dashed border-border text-[11px] tabular-nums text-muted-foreground">
+        <div className="flex justify-between mt-[18px] pt-4 border-t-2 border-border text-[11px] tabular-nums text-muted-foreground">
           <span>VALID · TODAY</span>
           <span>REZ-AUTH-01</span>
         </div>
