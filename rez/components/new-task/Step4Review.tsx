@@ -101,12 +101,12 @@ export default function Step5Review() {
         </p>
       </div>
 
-      <div className="border border-gray-200 rounded-xl overflow-hidden divide-y divide-gray-100">
+      <div className="border-2 border-border rounded-[2px] overflow-hidden divide-y divide-gray-100">
         {/* Task Type */}
         <div className="px-4 py-3 bg-white hover:bg-gray-50/50 transition-colors">
           <div className="flex items-center justify-between">
             <div className="flex items-center gap-3">
-              <div className="w-8 h-8 rounded-lg bg-[#5C29A3]/10 flex items-center justify-center">
+              <div className="w-8 h-8 rounded-[2px] bg-[#5C29A3]/10 flex items-center justify-center">
                 <Squares2X2Icon className="w-4 h-4 text-[#5C29A3]" />
               </div>
               <div>
@@ -128,7 +128,7 @@ export default function Step5Review() {
         <div className="px-4 py-3 bg-white hover:bg-gray-50/50 transition-colors">
           <div className="flex items-start justify-between">
             <div className="flex items-start gap-3">
-              <div className="w-8 h-8 rounded-lg bg-blue-50 flex items-center justify-center">
+              <div className="w-8 h-8 rounded-[2px] bg-blue-50 flex items-center justify-center">
                 <DocumentTextIcon className="w-4 h-4 text-blue-600" />
               </div>
               <div className="space-y-1.5">
@@ -156,7 +156,7 @@ export default function Step5Review() {
         <div className="px-4 py-3 bg-white hover:bg-gray-50/50 transition-colors">
           <div className="flex items-start justify-between">
             <div className="flex items-start gap-3">
-              <div className="w-8 h-8 rounded-lg bg-green-50 flex items-center justify-center">
+              <div className="w-8 h-8 rounded-[2px] bg-green-50 flex items-center justify-center">
                 <CurrencyDollarIcon className="w-4 h-4 text-green-600" />
               </div>
               <div className="space-y-1.5">
@@ -192,7 +192,7 @@ export default function Step5Review() {
         <div className="px-4 py-3 bg-white hover:bg-gray-50/50 transition-colors">
           <div className="flex items-start justify-between">
             <div className="flex items-start gap-3">
-              <div className="w-8 h-8 rounded-lg bg-amber-50 flex items-center justify-center">
+              <div className="w-8 h-8 rounded-[2px] bg-amber-50 flex items-center justify-center">
                 <LinkIcon className="w-4 h-4 text-amber-600" />
               </div>
               <div className="space-y-1.5 min-w-0 flex-1">
@@ -266,7 +266,7 @@ export default function Step5Review() {
         {/* Targeting (informational) */}
         <div className="px-4 py-3 bg-slate-50/80">
           <div className="flex items-start gap-3">
-            <div className="w-8 h-8 rounded-lg bg-slate-200/80 flex items-center justify-center flex-shrink-0">
+            <div className="w-8 h-8 rounded-[2px] bg-slate-200/80 flex items-center justify-center flex-shrink-0">
               <MapPinIcon className="w-4 h-4 text-slate-600" />
             </div>
             <div className="space-y-1.5">
@@ -282,7 +282,7 @@ export default function Step5Review() {
         {isSuperAdmin && (
           <div className="px-4 py-3 bg-[#5C29A3]/5">
             <div className="flex items-start gap-3">
-              <div className="w-8 h-8 rounded-lg bg-[#5C29A3]/10 flex items-center justify-center">
+              <div className="w-8 h-8 rounded-[2px] bg-[#5C29A3]/10 flex items-center justify-center">
                 <UserGroupIcon className="w-4 h-4 text-[#5C29A3]" />
               </div>
               <div className="flex-1">

@@ -147,7 +147,7 @@ function TasksContent() {
     <div className="min-h-screen p-6 md:p-8">
       {/* Rejection Alert Banner */}
       {hasRejectedTasks && !dismissedRejectionBanner && (
-        <div className="page-column-narrow mb-6 p-4 rounded-lg border border-red-200 bg-red-50 relative">
+        <div className="page-column-narrow mb-6 p-4 rounded-[2px] border-2 border-red-200 bg-red-50 relative">
           <div className="flex items-start gap-3">
             <ExclamationTriangleIcon className="w-5 h-5 text-red-600 flex-shrink-0 mt-0.5" />
             <div className="flex-1">
@@ -234,22 +234,22 @@ function TasksContent() {
         }}
       >
         <div className="flex justify-center mb-6">
-          <TabsList className="bg-card border border-border/50 p-1 rounded-lg h-auto w-fit">
+          <TabsList className="bg-card border-2 border-border p-1 rounded-[2px] h-auto w-fit">
             <TabsTrigger
               value="create"
-              className="data-[state=active]:bg-[#5C29A3] data-[state=active]:text-white data-[state=active]:shadow-sm px-4 py-2.5 rounded-md transition-all duration-200 text-sm font-medium"
+              className="data-[state=active]:bg-[#5C29A3] data-[state=active]:text-white data-[state=active]:shadow-[var(--shadow-brutal-sm)] px-4 py-2.5 rounded-md transition-all duration-200 text-sm font-medium"
             >
               <PlusIcon className="h-4 w-4 mr-2" />
               Create New Task
             </TabsTrigger>
             <TabsTrigger
               value="view-tasks"
-              className="data-[state=active]:bg-[#5C29A3] data-[state=active]:text-white data-[state=active]:shadow-sm px-4 py-2.5 rounded-md transition-all duration-200 text-sm font-medium relative"
+              className="data-[state=active]:bg-[#5C29A3] data-[state=active]:text-white data-[state=active]:shadow-[var(--shadow-brutal-sm)] px-4 py-2.5 rounded-md transition-all duration-200 text-sm font-medium relative"
             >
               <ListBulletIcon className="h-4 w-4 mr-2" />
               View Tasks
               {rejectedTasksCount > 0 && (
-                <Badge className="ml-2 h-5 min-w-5 px-1.5 flex items-center justify-center bg-red-500 text-white text-[10px] font-semibold rounded-full">
+                <Badge className="ml-2 h-5 min-w-5 px-1.5 flex items-center justify-center bg-red-500 text-white text-[10px] font-semibold rounded-[2px]">
                   {rejectedTasksCount > 9 ? '9+' : rejectedTasksCount}
                 </Badge>
               )}
@@ -259,14 +259,14 @@ function TasksContent() {
 
         <TabsContent value="create" className="mt-0">
           <div className="page-column-narrow">
-            <div className="enterprise-card bg-card rounded-lg border border-border/50 p-6">
+            <div className="enterprise-card bg-card rounded-[2px] border-2 border-border p-6">
               <NewTask />
             </div>
           </div>
         </TabsContent>
 
         <TabsContent value="view-tasks" className="mt-0">
-          <div className="enterprise-card bg-card rounded-lg border border-border/50 overflow-hidden">
+          <div className="enterprise-card bg-card rounded-[2px] border-2 border-border overflow-hidden">
             <ViewTasks />
           </div>
           <p className="text-sm text-muted-foreground mt-3">

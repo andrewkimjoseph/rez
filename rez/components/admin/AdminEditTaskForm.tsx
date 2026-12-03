@@ -422,7 +422,7 @@ export default function AdminEditTaskForm({
   };
 
   return (
-    <div className="rounded-lg border bg-card overflow-hidden">
+    <div className="rounded-[2px] border bg-card overflow-hidden">
         <Tabs defaultValue={defaultTab} className="w-full">
           <TabsList className="w-full justify-start rounded-none border-b border-gray-100 bg-transparent p-0 h-auto gap-0">
             <TabsTrigger value="basic" className="rounded-none border-b-2 border-transparent data-[state=active]:border-[#5C29A3] data-[state=active]:bg-transparent data-[state=active]:shadow-none px-4 py-3 text-sm font-medium text-gray-500 data-[state=active]:text-[#5C29A3]">
@@ -460,8 +460,8 @@ export default function AdminEditTaskForm({
                         key={t.value}
                         type="button"
                         onClick={() => type !== "doVideoInterview" && setType(t.value)}
-                        className={`px-3 py-2 rounded-lg border text-left text-sm transition-all ${
-                          type === t.value ? "border-[#5C29A3] bg-[#5C29A3]/5 text-[#5C29A3]" : "border-gray-200 hover:border-gray-300"
+                        className={`px-3 py-2 rounded-[2px] border text-left text-sm transition-all ${
+                          type === t.value ? "border-[#5C29A3] bg-[#5C29A3]/5 text-[#5C29A3]" : "border-border hover:border-gray-300"
                         } ${type === "doVideoInterview" ? "opacity-60 cursor-not-allowed" : ""}`}
                       >
                         {t.value === "fillAForm" ? <ClipboardDocumentListIcon className="w-4 h-4 inline mr-1.5 -mt-0.5" /> : <DevicePhoneMobileIcon className="w-4 h-4 inline mr-1.5 -mt-0.5" />}
@@ -643,7 +643,7 @@ export default function AdminEditTaskForm({
                   </Select>
                 </div>
                 {type === "answerPoll" && (
-                  <div className="rounded-lg border border-gray-200 bg-gray-50/50 p-4">
+                  <div className="rounded-[2px] border-2 border-border bg-gray-50/50 p-4">
                     <div className="mb-3">
                       <h4 className="text-sm font-semibold text-gray-900">Poll questions</h4>
                       <p className="text-xs text-gray-500 mt-0.5">
@@ -963,11 +963,11 @@ export default function AdminEditTaskForm({
                       </SelectValue>
                     </SelectTrigger>
                     <SelectContent>
-                      <SelectItem value="pending"><span className="flex items-center gap-2"><span className="w-2 h-2 rounded-full bg-yellow-500 shrink-0" /> Pending</span></SelectItem>
-                      <SelectItem value="approved"><span className="flex items-center gap-2"><span className="w-2 h-2 rounded-full bg-green-500 shrink-0" /> Approved</span></SelectItem>
-                      <SelectItem value="published"><span className="flex items-center gap-2"><span className="w-2 h-2 rounded-full bg-[#5C29A3] shrink-0" /> Published</span></SelectItem>
-                      <SelectItem value="archived"><span className="flex items-center gap-2"><span className="w-2 h-2 rounded-full bg-slate-500 shrink-0" /> Archived</span></SelectItem>
-                      <SelectItem value="rejected"><span className="flex items-center gap-2"><span className="w-2 h-2 rounded-full bg-red-500 shrink-0" /> Rejected</span></SelectItem>
+                      <SelectItem value="pending"><span className="flex items-center gap-2"><span className="w-2 h-2 rounded-[2px] bg-yellow-500 shrink-0" /> Pending</span></SelectItem>
+                      <SelectItem value="approved"><span className="flex items-center gap-2"><span className="w-2 h-2 rounded-[2px] bg-green-500 shrink-0" /> Approved</span></SelectItem>
+                      <SelectItem value="published"><span className="flex items-center gap-2"><span className="w-2 h-2 rounded-[2px] bg-[#5C29A3] shrink-0" /> Published</span></SelectItem>
+                      <SelectItem value="archived"><span className="flex items-center gap-2"><span className="w-2 h-2 rounded-[2px] bg-slate-500 shrink-0" /> Archived</span></SelectItem>
+                      <SelectItem value="rejected"><span className="flex items-center gap-2"><span className="w-2 h-2 rounded-[2px] bg-red-500 shrink-0" /> Rejected</span></SelectItem>
                     </SelectContent>
                   </Select>
                   <p className="text-[11px] text-gray-400 mt-1">
@@ -981,7 +981,7 @@ export default function AdminEditTaskForm({
 
                 {/* Rejection Reasons - Show when status is rejected */}
                 {reviewStatus === "rejected" && (
-                  <div className="rounded-lg border border-red-200 bg-red-50/50 p-4">
+                  <div className="rounded-[2px] border-2 border-red-200 bg-red-50/50 p-4">
                     <div className="flex items-center gap-1.5 mb-3">
                       <Label className="text-xs font-medium text-gray-700">Rejection reasons</Label>
                       <Tooltip>
@@ -1001,7 +1001,7 @@ export default function AdminEditTaskForm({
                         return (
                           <div
                             key={reason.id}
-                            className="flex items-start space-x-2 p-2 rounded-md border border-gray-200 bg-white hover:bg-gray-50 transition-colors"
+                            className="flex items-start space-x-2 p-2 rounded-md border-2 border-border bg-white hover:bg-gray-50 transition-colors"
                           >
                             <Checkbox
                               id={`rejection-reason-${reason.id}`}
@@ -1031,7 +1031,7 @@ export default function AdminEditTaskForm({
                   </div>
                 )}
 
-                <div className="rounded-lg border border-gray-200 divide-y divide-gray-100 overflow-hidden">
+                <div className="rounded-[2px] border-2 border-border divide-y divide-gray-100 overflow-hidden">
                   <div className="flex items-center justify-between px-3 py-2.5">
                     <div>
                       <p className="text-sm font-medium text-gray-900">Task available</p>
@@ -1049,7 +1049,7 @@ export default function AdminEditTaskForm({
                 </div>
 
                 {isSuperAdmin && (
-                  <div className="rounded-lg border border-[#5C29A3]/20 bg-[#5C29A3]/5 overflow-hidden">
+                  <div className="rounded-[2px] border-2 border-[#5C29A3]/20 bg-[#5C29A3]/5 overflow-hidden">
                     <div className="flex items-center justify-between px-3 py-2.5">
                       <div className="flex items-center gap-2">
                         <UserGroupIcon className="w-4 h-4 text-[#5C29A3]" />

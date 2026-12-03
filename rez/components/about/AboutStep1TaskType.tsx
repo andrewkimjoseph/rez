@@ -49,13 +49,13 @@ export default function AboutStep1TaskType() {
             return (
               <div
                 key={taskType.id}
-                className="relative p-3 rounded-xl border border-gray-200 bg-gray-50/50 cursor-not-allowed"
+                className="relative p-3 rounded-[2px] border-2 border-border bg-gray-50/50 cursor-not-allowed"
               >
                 <Badge className="absolute top-2 right-2 bg-amber-500 hover:bg-amber-500 text-white text-[10px] px-1.5 py-0">
                   Soon
                 </Badge>
                 <div className="flex items-center gap-3">
-                  <div className="w-9 h-9 rounded-lg bg-gray-100 flex items-center justify-center flex-shrink-0">
+                  <div className="w-9 h-9 rounded-[2px] bg-gray-100 flex items-center justify-center flex-shrink-0">
                     <IconComponent className="w-4 h-4 text-gray-400" />
                   </div>
                   <div className="min-w-0">
@@ -70,10 +70,10 @@ export default function AboutStep1TaskType() {
           return (
             <div
               key={taskType.id}
-              className={`relative p-3 rounded-xl border text-left transition-all duration-150 ${
+              className={`relative p-3 rounded-[2px] border text-left transition-all duration-150 ${
                 taskType.selected
                   ? 'border-[#5C29A3] bg-[#5C29A3]/5'
-                  : 'border-gray-200 hover:border-[#5C29A3]/40 bg-white hover:bg-gray-50/50'
+                  : 'border-border hover:border-[#5C29A3]/40 bg-white hover:bg-gray-50/50'
               }`}
             >
               {taskType.selected && (
@@ -82,7 +82,7 @@ export default function AboutStep1TaskType() {
                 </div>
               )}
               <div className="flex items-center gap-3">
-                <div className={`w-9 h-9 rounded-lg flex items-center justify-center flex-shrink-0 ${
+                <div className={`w-9 h-9 rounded-[2px] flex items-center justify-center flex-shrink-0 ${
                   taskType.selected ? 'bg-[#5C29A3] text-white' : 'bg-[#5C29A3]/10 text-[#5C29A3]'
                 }`}>
                   <IconComponent className="w-4 h-4" />

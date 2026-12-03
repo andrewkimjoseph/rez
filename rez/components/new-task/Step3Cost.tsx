@@ -206,7 +206,7 @@ export default function Step3Cost() {
         </div>
 
         {hasValues && (
-          <div className="p-3 rounded-lg border border-gray-200 bg-gray-50/50">
+          <div className="p-3 rounded-[2px] border-2 border-border bg-gray-50/50">
             {!meetsMinimums && (
               <p className="text-xs text-amber-600 mb-2">
                 {isOnlineSurvey

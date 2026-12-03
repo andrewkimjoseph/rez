@@ -204,7 +204,7 @@ export default function AdminDashboard() {
 
         {/* Error State */}
         {error && (
-          <div className="bg-destructive/10 border border-destructive/20 text-destructive px-4 py-3 rounded-lg">
+          <div className="bg-destructive/10 border-2 border-destructive/20 text-destructive px-4 py-3 rounded-[2px]">
             <p className="text-sm font-medium">Error: {error}</p>
           </div>
         )}
@@ -212,7 +212,7 @@ export default function AdminDashboard() {
         {/* Stats Grid */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 md:gap-6">
           {stats.map((stat) => (
-            <Card key={stat.title} className="enterprise-card border-0">
+            <Card key={stat.title} className="enterprise-card">
               <CardHeader className="flex flex-row items-center justify-between pb-2">
                 <div className="space-y-1">
                   <CardTitle className="text-sm font-medium text-muted-foreground">
@@ -222,7 +222,7 @@ export default function AdminDashboard() {
                     {stat.description}
                   </CardDescription>
                 </div>
-                <div className={`p-2.5 rounded-lg ${stat.iconBg}`}>
+                <div className={`p-2.5 rounded-[2px] ${stat.iconBg}`}>
                   <stat.icon className={`h-5 w-5 ${stat.iconColor}`} />
                 </div>
               </CardHeader>
@@ -244,9 +244,9 @@ export default function AdminDashboard() {
           <h2 className="text-lg font-semibold text-foreground">Admin Actions</h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
             <Link href="/admin/tasks" className="group">
-              <Card className="enterprise-card border-0 h-full transition-all duration-200 hover:shadow-md hover:border-primary/20 cursor-pointer">
+              <Card className="enterprise-card h-full transition-all duration-200 hover:shadow-[var(--shadow-brutal)] hover:border-primary cursor-pointer">
                 <CardContent className="flex items-start gap-4 p-5">
-                  <div className="p-3 rounded-xl bg-primary/10 group-hover:bg-primary/15 transition-colors">
+                  <div className="p-3 rounded-[2px] bg-primary/10 group-hover:bg-primary/15 transition-colors">
                     <ClipboardDocumentListIcon className="h-5 w-5 text-primary" />
                   </div>
                   <div className="space-y-1">
@@ -262,9 +262,9 @@ export default function AdminDashboard() {
             </Link>
 
             <Link href="/admin/task-masters" className="group">
-              <Card className="enterprise-card border-0 h-full transition-all duration-200 hover:shadow-md hover:border-primary/20 cursor-pointer">
+              <Card className="enterprise-card h-full transition-all duration-200 hover:shadow-[var(--shadow-brutal)] hover:border-primary cursor-pointer">
                 <CardContent className="flex items-start gap-4 p-5">
-                  <div className="p-3 rounded-xl bg-blue-500/10 group-hover:bg-blue-500/15 transition-colors">
+                  <div className="p-3 rounded-[2px] bg-blue-500/10 group-hover:bg-blue-500/15 transition-colors">
                     <UsersIcon className="h-5 w-5 text-blue-600" />
                   </div>
                   <div className="space-y-1">
@@ -280,9 +280,9 @@ export default function AdminDashboard() {
             </Link>
 
             <Link href="/admin/task-completions" className="group">
-              <Card className="enterprise-card border-0 h-full transition-all duration-200 hover:shadow-md hover:border-primary/20 cursor-pointer">
+              <Card className="enterprise-card h-full transition-all duration-200 hover:shadow-[var(--shadow-brutal)] hover:border-primary cursor-pointer">
                 <CardContent className="flex items-start gap-4 p-5">
-                  <div className="p-3 rounded-xl bg-green-500/10 group-hover:bg-green-500/15 transition-colors">
+                  <div className="p-3 rounded-[2px] bg-green-500/10 group-hover:bg-green-500/15 transition-colors">
                     <CheckCircleIcon className="h-5 w-5 text-green-600" />
                   </div>
                   <div className="space-y-1 flex-1">
@@ -305,9 +305,9 @@ export default function AdminDashboard() {
             </Link>
 
             <Link href="/admin/participants" className="group">
-              <Card className="enterprise-card border-0 h-full transition-all duration-200 hover:shadow-md hover:border-primary/20 cursor-pointer">
+              <Card className="enterprise-card h-full transition-all duration-200 hover:shadow-[var(--shadow-brutal)] hover:border-primary cursor-pointer">
                 <CardContent className="flex items-start gap-4 p-5">
-                  <div className="p-3 rounded-xl bg-violet-500/10 group-hover:bg-violet-500/15 transition-colors">
+                  <div className="p-3 rounded-[2px] bg-violet-500/10 group-hover:bg-violet-500/15 transition-colors">
                     <UsersIcon className="h-5 w-5 text-violet-600" />
                   </div>
                   <div className="space-y-1">
@@ -323,9 +323,9 @@ export default function AdminDashboard() {
             </Link>
 
             <Link href="/admin/withdrawal-methods" className="group">
-              <Card className="enterprise-card border-0 h-full transition-all duration-200 hover:shadow-md hover:border-primary/20 cursor-pointer">
+              <Card className="enterprise-card h-full transition-all duration-200 hover:shadow-[var(--shadow-brutal)] hover:border-primary cursor-pointer">
                 <CardContent className="flex items-start gap-4 p-5">
-                  <div className="p-3 rounded-xl bg-emerald-500/10 group-hover:bg-emerald-500/15 transition-colors">
+                  <div className="p-3 rounded-[2px] bg-emerald-500/10 group-hover:bg-emerald-500/15 transition-colors">
                     <BanknotesIcon className="h-5 w-5 text-emerald-600" />
                   </div>
                   <div className="space-y-1">

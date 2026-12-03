@@ -560,7 +560,7 @@ export default function AdminTasksPage() {
             >
               Active
               {activeCount > 0 && (
-                <Badge className={`ml-1.5 h-5 min-w-5 px-1.5 text-xs font-semibold tabular-nums border-0 rounded-full ${activeFilter === 'active' ? 'bg-white/25 text-white' : 'bg-[#5C29A3] text-white'}`}>
+                <Badge className={`ml-1.5 h-5 min-w-5 px-1.5 text-xs font-semibold tabular-nums border-0 rounded-[2px] ${activeFilter === 'active' ? 'bg-white/25 text-white' : 'bg-[#5C29A3] text-white'}`}>
                   {activeCount}
                 </Badge>
               )}
@@ -580,7 +580,7 @@ export default function AdminTasksPage() {
             >
               Pending
               {pendingCount > 0 && (
-                <Badge className="ml-1.5 h-5 min-w-5 px-1.5 text-xs font-semibold tabular-nums bg-amber-500 text-white border-0 rounded-full hover:bg-amber-500">
+                <Badge className="ml-1.5 h-5 min-w-5 px-1.5 text-xs font-semibold tabular-nums bg-amber-500 text-white border-0 rounded-[2px] hover:bg-amber-500">
                   {pendingCount}
                 </Badge>
               )}
@@ -593,7 +593,7 @@ export default function AdminTasksPage() {
             >
               Approved
               {approvedCount > 0 && (
-                <Badge className={`ml-1.5 h-5 min-w-5 px-1.5 text-xs font-semibold tabular-nums border-0 rounded-full ${reviewFilter === 'approved' ? 'bg-white/25 text-white' : 'bg-green-600 text-white hover:bg-green-600'}`}>
+                <Badge className={`ml-1.5 h-5 min-w-5 px-1.5 text-xs font-semibold tabular-nums border-0 rounded-[2px] ${reviewFilter === 'approved' ? 'bg-white/25 text-white' : 'bg-green-600 text-white hover:bg-green-600'}`}>
                   {approvedCount}
                 </Badge>
               )}
@@ -606,7 +606,7 @@ export default function AdminTasksPage() {
             >
               Published
               {publishedCount > 0 && (
-                <Badge className={`ml-1.5 h-5 min-w-5 px-1.5 text-xs font-semibold tabular-nums border-0 rounded-full ${reviewFilter === 'published' ? 'bg-white/25 text-white' : 'bg-[#5C29A3] text-white hover:bg-[#5C29A3]'}`}>
+                <Badge className={`ml-1.5 h-5 min-w-5 px-1.5 text-xs font-semibold tabular-nums border-0 rounded-[2px] ${reviewFilter === 'published' ? 'bg-white/25 text-white' : 'bg-[#5C29A3] text-white hover:bg-[#5C29A3]'}`}>
                   {publishedCount}
                 </Badge>
               )}
@@ -619,7 +619,7 @@ export default function AdminTasksPage() {
             >
               Archived
               {archivedCount > 0 && (
-                <Badge className={`ml-1.5 h-5 min-w-5 px-1.5 text-xs font-semibold tabular-nums border-0 rounded-full ${reviewFilter === 'archived' ? 'bg-white/25 text-white' : 'bg-slate-600 text-white hover:bg-slate-600'}`}>
+                <Badge className={`ml-1.5 h-5 min-w-5 px-1.5 text-xs font-semibold tabular-nums border-0 rounded-[2px] ${reviewFilter === 'archived' ? 'bg-white/25 text-white' : 'bg-slate-600 text-white hover:bg-slate-600'}`}>
                   {archivedCount}
                 </Badge>
               )}
@@ -632,7 +632,7 @@ export default function AdminTasksPage() {
             >
               Rejected
               {rejectedCount > 0 && (
-                <Badge className={`ml-1.5 h-5 min-w-5 px-1.5 text-xs font-semibold tabular-nums border-0 rounded-full ${reviewFilter === 'rejected' ? 'bg-white/25 text-white' : 'bg-red-600 text-white hover:bg-red-600'}`}>
+                <Badge className={`ml-1.5 h-5 min-w-5 px-1.5 text-xs font-semibold tabular-nums border-0 rounded-[2px] ${reviewFilter === 'rejected' ? 'bg-white/25 text-white' : 'bg-red-600 text-white hover:bg-red-600'}`}>
                   {rejectedCount}
                 </Badge>
               )}
@@ -643,7 +643,7 @@ export default function AdminTasksPage() {
 
         {/* Error State */}
         {error && (
-          <div className="bg-destructive/10 border border-destructive/20 text-destructive px-4 py-3 rounded-lg">
+          <div className="bg-destructive/10 border-2 border-destructive/20 text-destructive px-4 py-3 rounded-[2px]">
             <p className="text-sm font-medium">Error: {error}</p>
           </div>
         )}
@@ -659,7 +659,7 @@ export default function AdminTasksPage() {
         {/* Empty State */}
         {!isLoadingTasks && sortedTasks.length === 0 && (
           <div className="flex flex-col items-center justify-center py-16">
-            <div className="p-3 rounded-full bg-muted mb-3">
+            <div className="p-3 rounded-[2px] bg-muted mb-3">
               <XCircleIcon className="h-6 w-6 text-muted-foreground" />
             </div>
             <p className="font-medium text-foreground">
@@ -670,7 +670,7 @@ export default function AdminTasksPage() {
 
         {/* Tasks Table */}
         {!isLoadingTasks && sortedTasks.length > 0 && (
-          <div className="bg-white rounded-lg border border-border/50 overflow-hidden shadow-sm">
+          <div className="bg-white rounded-[2px] border-2 border-border overflow-hidden shadow-[var(--shadow-brutal-sm)]">
             <Table>
               <TableHeader>
                 <TableRow className="bg-muted/30 hover:bg-muted/30">

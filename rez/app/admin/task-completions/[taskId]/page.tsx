@@ -787,7 +787,7 @@ export default function AdminTaskCompletionsDetailPage() {
   if (!isLoadingTasks && task && !isTaskActive) {
     return (
       <div className="min-h-screen p-6 md:p-8 flex flex-col items-center justify-center">
-        <div className="p-3 rounded-full bg-amber-500/10 mb-3">
+        <div className="p-3 rounded-[2px] bg-amber-500/10 mb-3">
           <NoSymbolIcon className="h-6 w-6 text-amber-600" />
         </div>
         <p className="font-medium text-foreground">This task is not active</p>
@@ -807,7 +807,7 @@ export default function AdminTaskCompletionsDetailPage() {
   if (!isLoadingTasks && !task && taskId) {
     return (
       <div className="min-h-screen p-6 md:p-8 flex flex-col items-center justify-center">
-        <div className="p-3 rounded-full bg-muted mb-3">
+        <div className="p-3 rounded-[2px] bg-muted mb-3">
           <XCircleIcon className="h-6 w-6 text-muted-foreground" />
         </div>
         <p className="font-medium text-foreground">Task not found</p>
@@ -984,7 +984,7 @@ export default function AdminTaskCompletionsDetailPage() {
 
         {!isLoadingCompletions && taskCompletions.length === 0 && (
           <div className="flex flex-col items-center justify-center py-16">
-            <div className="p-3 rounded-full bg-muted mb-3">
+            <div className="p-3 rounded-[2px] bg-muted mb-3">
               <XCircleIcon className="h-6 w-6 text-muted-foreground" />
             </div>
             <p className="font-medium text-foreground">No completions yet</p>
@@ -996,7 +996,7 @@ export default function AdminTaskCompletionsDetailPage() {
 
         {!isLoadingCompletions && taskCompletions.length > 0 && filteredCompletions.length === 0 && (
           <div className="flex flex-col items-center justify-center py-16">
-            <div className="p-3 rounded-full bg-muted mb-3">
+            <div className="p-3 rounded-[2px] bg-muted mb-3">
               <XCircleIcon className="h-6 w-6 text-muted-foreground" />
             </div>
             <p className="font-medium text-foreground">
@@ -1013,7 +1013,7 @@ export default function AdminTaskCompletionsDetailPage() {
         )}
 
         {!isLoadingCompletions && taskCompletions.length > 0 && filteredCompletions.length > 0 && (
-          <div className="bg-white rounded-lg border border-border/50 overflow-hidden shadow-sm">
+          <div className="bg-white rounded-[2px] border-2 border-border overflow-hidden shadow-[var(--shadow-brutal-sm)]">
             <div className="overflow-x-auto" style={{ scrollbarGutter: 'stable' }}>
               <div className="min-w-max">
                 <Table className="w-full">
@@ -1395,7 +1395,7 @@ export default function AdminTaskCompletionsDetailPage() {
               </div>
             </div>
             {hasMoreCompletions && (
-              <div className="flex justify-center py-4 border-t border-border/50">
+              <div className="flex justify-center py-4 border-t border-border">
                 <Button
                   variant="outline"
                   size="sm"

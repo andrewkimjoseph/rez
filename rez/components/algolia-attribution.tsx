@@ -13,7 +13,7 @@ export function AlgoliaAttribution() {
       href="https://www.algolia.com/"
       target="_blank"
       rel="noopener noreferrer"
-      className="inline-flex items-center gap-2 px-3 py-1.5 h-9 rounded-r-full border border-[#2A3B5C] bg-white text-[#5D6D8B] text-sm font-medium hover:text-[#2A3B5C] transition-colors shrink-0"
+      className="inline-flex items-center gap-2 px-3 py-1.5 h-9 rounded-r-full border-2 border-[#2A3B5C] bg-white text-[#5D6D8B] text-sm font-medium hover:text-[#2A3B5C] transition-colors shrink-0"
       aria-label="Powered by Algolia"
     >
       <span>Powered by</span>

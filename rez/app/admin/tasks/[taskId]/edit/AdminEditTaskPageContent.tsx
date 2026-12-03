@@ -110,7 +110,7 @@ export default function AdminEditTaskPageContent() {
             </span>
           </Link>
           <div className="flex flex-col items-center justify-center py-16">
-            <div className="p-3 rounded-full bg-muted mb-3">
+            <div className="p-3 rounded-[2px] bg-muted mb-3">
               <XCircleIcon className="h-6 w-6 text-muted-foreground" />
             </div>
             <p className="font-medium text-foreground">Task not found</p>

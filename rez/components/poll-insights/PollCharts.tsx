@@ -33,7 +33,7 @@ function rowColor(palette: ChartPalette, index: number): string {
 function ColorDot({ color }: { color: string }) {
   return (
     <span
-      className="h-2.5 w-2.5 shrink-0 rounded-full"
+      className="h-2.5 w-2.5 shrink-0 rounded-[2px]"
       style={{ backgroundColor: color }}
     />
   );
@@ -79,9 +79,9 @@ export function ProgressRows({
                 {row.value} ({row.pct}%)
               </span>
             </div>
-            <div className={`${barClassName} rounded-full overflow-hidden ${trackClassName}`}>
+            <div className={`${barClassName} rounded-[2px] overflow-hidden ${trackClassName}`}>
               <div
-                className="h-full rounded-full transition-all duration-500 ease-out"
+                className="h-full rounded-[2px] transition-all duration-500 ease-out"
                 style={{
                   width: `${row.pct}%`,
                   backgroundColor: color,

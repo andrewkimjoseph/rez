@@ -218,7 +218,7 @@ export default function AdminWithdrawalMethodsPage() {
 
         {!isLoading && methods.length === 0 && (
           <div className="flex flex-col items-center justify-center py-16">
-            <div className="p-3 rounded-full bg-muted mb-3">
+            <div className="p-3 rounded-[2px] bg-muted mb-3">
               <XCircleIcon className="h-6 w-6 text-muted-foreground" />
             </div>
             <p className="font-medium text-foreground">
@@ -228,7 +228,7 @@ export default function AdminWithdrawalMethodsPage() {
         )}
 
         {!isLoading && methods.length > 0 && (
-          <div className="bg-white rounded-lg border border-border/50 overflow-hidden shadow-sm">
+          <div className="bg-white rounded-[2px] border-2 border-border overflow-hidden shadow-[var(--shadow-brutal-sm)]">
             <Table>
               <TableHeader>
                 <TableRow className="bg-muted/30 hover:bg-muted/30">
@@ -287,7 +287,7 @@ export default function AdminWithdrawalMethodsPage() {
               </TableBody>
             </Table>
             {hasMore && (
-              <div className="flex justify-center py-4 border-t border-border/50">
+              <div className="flex justify-center py-4 border-t border-border">
                 <Button variant="outline" size="sm" onClick={loadMore} disabled={isLoadingMore}>
                   {isLoadingMore ? (
                     <>

@@ -23,7 +23,7 @@ const chartConfig = {
 
 export default function TimeOfTaskCompletions() {
   return (
-    <ChartContainer config={chartConfig} className="bg-white rounded-lg border p-6">
+    <ChartContainer config={chartConfig} className="bg-white rounded-[2px] border p-6">
       <>
         <h3 className="font-semibold mb-4">Time of Task Completions</h3>
         <BarChart width={500} height={250} data={data}>

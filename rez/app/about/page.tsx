@@ -73,12 +73,12 @@ function Stepper({ currentStep }: { currentStep: number }) {
                 className="flex flex-col items-center"
               >
                 <div
-                  className={`relative z-10 rounded-full w-8 h-8 sm:w-10 sm:h-10 flex items-center justify-center font-semibold border-2 ${
+                  className={`relative z-10 rounded-[2px] w-8 h-8 sm:w-10 sm:h-10 flex items-center justify-center font-semibold border-2 ${
                     isCurrent
-                      ? "bg-[#5C29A3] text-white border-[#5C29A3] shadow-lg shadow-[#5C29A3]/30"
+                      ? "bg-[#5C29A3] text-white border-[#5C29A3] shadow-[var(--shadow-brutal-lg)]"
                       : isCompleted
                       ? "bg-[#5C29A3] text-white border-[#5C29A3]"
-                      : "bg-white text-gray-400 border-gray-200"
+                      : "bg-white text-gray-400 border-border"
                   }`}
                 >
                   {isCompleted ? (
@@ -218,9 +218,9 @@ export default function AboutPage() {
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mt-8">
-            <Card className="enterprise-card border-0">
+            <Card className="enterprise-card">
               <CardHeader>
-                <div className="p-3 rounded-xl bg-primary/10 w-fit mb-2">
+                <div className="p-3 rounded-[2px] bg-primary/10 w-fit mb-2">
                   <ClipboardDocumentListIcon className="h-6 w-6 text-primary" />
                 </div>
                 <CardTitle>Task Creation</CardTitle>
@@ -230,9 +230,9 @@ export default function AboutPage() {
               </CardHeader>
             </Card>
 
-            <Card className="enterprise-card border-0">
+            <Card className="enterprise-card">
               <CardHeader>
-                <div className="p-3 rounded-xl bg-[#EFECFD] w-fit mb-2">
+                <div className="p-3 rounded-[2px] bg-[#EFECFD] w-fit mb-2">
                   <ChartBarIcon className="h-6 w-6 text-[#5C29A3]" />
                 </div>
                 <CardTitle>Task Management</CardTitle>
@@ -242,9 +242,9 @@ export default function AboutPage() {
               </CardHeader>
             </Card>
 
-            <Card className="enterprise-card border-0">
+            <Card className="enterprise-card">
               <CardHeader>
-                <div className="p-3 rounded-xl bg-blue-500/10 w-fit mb-2">
+                <div className="p-3 rounded-[2px] bg-blue-500/10 w-fit mb-2">
                   <CheckCircleIcon className="h-6 w-6 text-blue-600" />
                 </div>
                 <CardTitle>Analytics</CardTitle>
@@ -260,7 +260,7 @@ export default function AboutPage() {
 
         {/* Key Value Proposition */}
         <section className="space-y-6">
-          <Card className="enterprise-card border-0 bg-gradient-to-br from-primary/5 via-primary/10 to-primary/5">
+          <Card className="enterprise-card bg-gradient-to-br from-primary/5 via-primary/10 to-primary/5">
             <CardContent className="p-4 sm:p-6 md:p-8">
               <div className="text-center space-y-3 sm:space-y-4">
                 <ArrowRightCircleIcon className="h-10 w-10 sm:h-12 sm:w-12 text-primary mx-auto" />
@@ -298,10 +298,10 @@ export default function AboutPage() {
           </div>
 
           {/* Step 1: Task Type */}
-          <Card className="enterprise-card border-0">
+          <Card className="enterprise-card">
             <CardHeader className="p-4 sm:p-6">
               <div className="flex flex-col sm:flex-row items-start gap-3 sm:gap-4">
-                <div className="p-2 sm:p-3 rounded-xl bg-primary/10 shrink-0">
+                <div className="p-2 sm:p-3 rounded-[2px] bg-primary/10 shrink-0">
                   <span className="text-xl sm:text-2xl font-bold text-primary">1</span>
                 </div>
                 <div className="flex-1 min-w-0">
@@ -324,10 +324,10 @@ export default function AboutPage() {
           </Card>
 
           {/* Step 2: Task Details */}
-          <Card className="enterprise-card border-0">
+          <Card className="enterprise-card">
             <CardHeader className="p-4 sm:p-6">
               <div className="flex flex-col sm:flex-row items-start gap-3 sm:gap-4">
-                <div className="p-2 sm:p-3 rounded-xl bg-primary/10 shrink-0">
+                <div className="p-2 sm:p-3 rounded-[2px] bg-primary/10 shrink-0">
                   <span className="text-xl sm:text-2xl font-bold text-primary">2</span>
                 </div>
                 <div className="flex-1 min-w-0">
@@ -350,10 +350,10 @@ export default function AboutPage() {
           </Card>
 
           {/* Step 3: Cost */}
-          <Card className="enterprise-card border-0">
+          <Card className="enterprise-card">
             <CardHeader className="p-4 sm:p-6">
               <div className="flex flex-col sm:flex-row items-start gap-3 sm:gap-4">
-                <div className="p-2 sm:p-3 rounded-xl bg-primary/10 shrink-0">
+                <div className="p-2 sm:p-3 rounded-[2px] bg-primary/10 shrink-0">
                   <span className="text-xl sm:text-2xl font-bold text-primary">3</span>
                 </div>
                 <div className="flex-1 min-w-0">
@@ -377,10 +377,10 @@ export default function AboutPage() {
           </Card>
 
           {/* Step 4: Links */}
-          <Card className="enterprise-card border-0">
+          <Card className="enterprise-card">
             <CardHeader className="p-4 sm:p-6">
               <div className="flex flex-col sm:flex-row items-start gap-3 sm:gap-4">
-                <div className="p-2 sm:p-3 rounded-xl bg-primary/10 shrink-0">
+                <div className="p-2 sm:p-3 rounded-[2px] bg-primary/10 shrink-0">
                   <span className="text-xl sm:text-2xl font-bold text-primary">4</span>
                 </div>
                 <div className="flex-1 min-w-0">
@@ -415,10 +415,10 @@ export default function AboutPage() {
           </Card>
 
           {/* Step 5: Review */}
-          <Card className="enterprise-card border-0">
+          <Card className="enterprise-card">
             <CardHeader className="p-4 sm:p-6">
               <div className="flex flex-col sm:flex-row items-start gap-3 sm:gap-4">
-                <div className="p-2 sm:p-3 rounded-xl bg-primary/10 shrink-0">
+                <div className="p-2 sm:p-3 rounded-[2px] bg-primary/10 shrink-0">
                   <span className="text-xl sm:text-2xl font-bold text-primary">5</span>
                 </div>
                 <div className="flex-1 min-w-0">
@@ -454,10 +454,10 @@ export default function AboutPage() {
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-            <Card className="enterprise-card border-0">
+            <Card className="enterprise-card">
               <CardHeader>
                 <div className="flex items-center gap-3 mb-2">
-                  <div className="p-2 rounded-lg bg-primary/10">
+                  <div className="p-2 rounded-[2px] bg-primary/10">
                     <UserGroupIcon className="h-5 w-5 text-primary" />
                   </div>
                   <CardTitle>Organization Management</CardTitle>
@@ -469,10 +469,10 @@ export default function AboutPage() {
               </CardHeader>
             </Card>
 
-            <Card className="enterprise-card border-0">
+            <Card className="enterprise-card">
               <CardHeader>
                 <div className="flex items-center gap-3 mb-2">
-                  <div className="p-2 rounded-lg bg-primary/10">
+                  <div className="p-2 rounded-[2px] bg-primary/10">
                     <ChartBarIcon className="h-5 w-5 text-primary" />
                   </div>
                   <CardTitle>Real-Time Analytics</CardTitle>
@@ -484,10 +484,10 @@ export default function AboutPage() {
               </CardHeader>
             </Card>
 
-            <Card className="enterprise-card border-0">
+            <Card className="enterprise-card">
               <CardHeader>
                 <div className="flex items-center gap-3 mb-2">
-                  <div className="p-2 rounded-lg bg-primary/10">
+                  <div className="p-2 rounded-[2px] bg-primary/10">
                     <GlobeAltIcon className="h-5 w-5 text-primary" />
                   </div>
                   <CardTitle>Global Reach</CardTitle>
@@ -499,10 +499,10 @@ export default function AboutPage() {
               </CardHeader>
             </Card>
 
-            <Card className="enterprise-card border-0">
+            <Card className="enterprise-card">
               <CardHeader>
                 <div className="flex items-center gap-3 mb-2">
-                  <div className="p-2 rounded-lg bg-primary/10">
+                  <div className="p-2 rounded-[2px] bg-primary/10">
                     <CheckCircleIcon className="h-5 w-5 text-primary" />
                   </div>
                   <CardTitle>Quality Assurance</CardTitle>
@@ -527,7 +527,7 @@ export default function AboutPage() {
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            <Card className="enterprise-card border-0">
+            <Card className="enterprise-card">
               <CardHeader>
                 <CardTitle className="font-display text-xl">Primary Users</CardTitle>
                 <CardDescription className="text-base">
@@ -537,7 +537,7 @@ export default function AboutPage() {
               </CardHeader>
             </Card>
 
-            <Card className="enterprise-card border-0">
+            <Card className="enterprise-card">
               <CardHeader>
                 <CardTitle className="font-display text-xl">Secondary Users</CardTitle>
                 <CardDescription className="text-base">
@@ -547,7 +547,7 @@ export default function AboutPage() {
               </CardHeader>
             </Card>
 
-            <Card className="enterprise-card border-0">
+            <Card className="enterprise-card">
               <CardHeader>
                 <CardTitle className="font-display text-xl">Focus Area</CardTitle>
                 <CardDescription className="text-base">
@@ -563,7 +563,7 @@ export default function AboutPage() {
 
         {/* Call to Action */}
         <section className="space-y-6">
-          <Card className="enterprise-card border-0 bg-gradient-to-br from-primary/10 via-primary/5 to-primary/10">
+          <Card className="enterprise-card bg-gradient-to-br from-primary/10 via-primary/5 to-primary/10">
             <CardContent className="p-4 sm:p-6 md:p-8 text-center space-y-4 sm:space-y-6">
               <h2 className="type-h2 text-foreground px-2">
                 Ready to Launch Your Research?

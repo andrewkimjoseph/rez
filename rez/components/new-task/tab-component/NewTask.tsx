@@ -72,12 +72,12 @@ function Stepper({ step }: { step: TaskStep }) {
               >
                 {/* Step circle */}
                 <div
-                  className={`relative z-10 rounded-full w-10 h-10 flex items-center justify-center font-semibold border-2 transition-all duration-300 ${
+                  className={`relative z-10 rounded-[2px] w-10 h-10 flex items-center justify-center font-semibold border-2 transition-all duration-300 ${
                     isCurrent
-                      ? "bg-[#5C29A3] text-white border-[#5C29A3] shadow-lg shadow-[#5C29A3]/30 scale-110"
+                      ? "bg-[#5C29A3] text-white border-[#5C29A3] shadow-[var(--shadow-brutal-lg)] scale-110"
                       : isCompleted
                       ? "bg-[#5C29A3] text-white border-[#5C29A3]"
-                      : "bg-white text-gray-400 border-gray-200"
+                      : "bg-white text-gray-400 border-border"
                   }`}
                 >
                   {isCompleted ? (
@@ -114,7 +114,7 @@ function Stepper({ step }: { step: TaskStep }) {
 
       {/* Current step indicator */}
       <div className="text-center">
-        <span className="inline-flex items-center gap-2 text-sm text-gray-500 bg-gray-50 px-4 py-1.5 rounded-full">
+        <span className="inline-flex items-center gap-2 text-sm text-gray-500 bg-gray-50 px-4 py-1.5 rounded-[2px]">
           <span className="font-medium text-[#5C29A3]">Step {step}</span>
           <span>of {totalSteps}</span>
           <span className="text-gray-300">|</span>
@@ -504,7 +504,7 @@ export default function NewTask() {
     <Card className="p-6">
       <div className="flex items-start space-x-4">
         <div className="flex-shrink-0">
-          <div className="w-12 h-12 bg-orange-100 rounded-full flex items-center justify-center">
+          <div className="w-12 h-12 bg-orange-100 rounded-[2px] flex items-center justify-center">
             <ClockIcon className="w-6 h-6 text-orange-600" />
           </div>
         </div>
@@ -527,7 +527,7 @@ export default function NewTask() {
             </span>
             .
           </p>
-          <div className="flex items-center space-x-2 p-3 bg-orange-50 rounded-lg">
+          <div className="flex items-center space-x-2 p-3 bg-orange-50 rounded-[2px]">
             <ExclamationCircleIcon className="w-5 h-5 text-orange-600" />
             <span className="text-orange-800 font-medium">
               You can create your next task in{" "}
@@ -546,7 +546,7 @@ export default function NewTask() {
     <Card className="p-6">
       <div className="flex items-start space-x-4">
         <div className="flex-shrink-0">
-          <div className="w-12 h-12 bg-red-100 rounded-full flex items-center justify-center">
+          <div className="w-12 h-12 bg-red-100 rounded-[2px] flex items-center justify-center">
             <ExclamationCircleIcon className="w-6 h-6 text-red-600" />
           </div>
         </div>

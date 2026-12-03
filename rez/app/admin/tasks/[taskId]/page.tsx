@@ -419,7 +419,7 @@ export default function AdminTaskDetailsPage() {
             <span className="text-sm">Back to All Tasks</span>
           </Link>
           <div className="flex flex-col items-center justify-center py-16">
-            <div className="p-3 rounded-full bg-muted mb-3">
+            <div className="p-3 rounded-[2px] bg-muted mb-3">
               <XCircleIcon className="h-6 w-6 text-muted-foreground" />
             </div>
             <p className="font-medium text-foreground">Task not found</p>
@@ -580,7 +580,7 @@ export default function AdminTaskDetailsPage() {
 
         {task.type === "answerPoll" && (
           <div
-            className={`rounded-lg border p-4 ${
+            className={`rounded-[2px] border p-4 ${
               task.reviewStatus === "pending"
                 ? "border-[#5C29A3]/30 bg-[#EFECFD]/20"
                 : "bg-card"
@@ -629,7 +629,7 @@ export default function AdminTaskDetailsPage() {
         )}
 
         {/* Dense Key-Value Grid */}
-        <dl className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-x-4 gap-y-2.5 p-4 rounded-lg border bg-muted/30">
+        <dl className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-x-4 gap-y-2.5 p-4 rounded-[2px] border bg-muted/30">
           <div>
             <dt className="text-xs text-muted-foreground">Type</dt>
             <dd className="font-medium text-sm mt-0.5">{formattedData.typeLabel}</dd>
@@ -768,7 +768,7 @@ export default function AdminTaskDetailsPage() {
 
         {/* Instructions - Truncated with expand */}
         {formattedData.instructions && (
-          <div className="rounded-lg border bg-muted/30 p-4">
+          <div className="rounded-[2px] border bg-muted/30 p-4">
             <div className="flex items-center gap-2 mb-2">
               <ChartBarIcon className="h-4 w-4 text-primary" />
               <span className="text-sm font-medium">Instructions</span>
@@ -936,7 +936,7 @@ export default function AdminTaskDetailsPage() {
 
         {/* Payment Terms - Truncated with expand */}
         {formattedData.paymentTerms && (
-          <div className="rounded-lg border bg-muted/30 p-4">
+          <div className="rounded-[2px] border bg-muted/30 p-4">
             <div className="flex items-center gap-2 mb-2">
               <CurrencyDollarIcon className="h-4 w-4 text-primary" />
               <span className="text-sm font-medium">Payment Terms</span>

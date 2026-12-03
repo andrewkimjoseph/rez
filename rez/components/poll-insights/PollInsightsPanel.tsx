@@ -106,7 +106,7 @@ export default function PollInsightsPanel({ taskId }: PollInsightsPanelProps) {
   return (
     <div className="space-y-6">
       {refreshError && (
-        <p className="text-sm text-amber-700 bg-amber-50 border border-amber-200/80 rounded-lg px-3 py-2">
+        <p className="text-sm text-amber-700 bg-amber-50 border-2 border-amber-200/80 rounded-[2px] px-3 py-2">
           Couldn&apos;t refresh — showing last updated data.
         </p>
       )}
@@ -156,7 +156,7 @@ export default function PollInsightsPanel({ taskId }: PollInsightsPanelProps) {
         return (
           <section
             key={question.questionId}
-            className="enterprise-card rounded-lg border border-border/50 bg-card p-5"
+            className="enterprise-card rounded-[2px] border-2 border-border bg-card p-5"
           >
             <h3 className="text-lg font-semibold mb-1">
               Question {index + 1}
@@ -175,7 +175,7 @@ export default function PollInsightsPanel({ taskId }: PollInsightsPanelProps) {
       )}
 
       {demographicsError && (
-        <p className="text-sm text-amber-700 bg-amber-50 border border-amber-200/80 rounded-lg px-3 py-2">
+        <p className="text-sm text-amber-700 bg-amber-50 border-2 border-amber-200/80 rounded-[2px] px-3 py-2">
           Demographics are taking longer to load. Poll results are available now.
         </p>
       )}
@@ -184,15 +184,15 @@ export default function PollInsightsPanel({ taskId }: PollInsightsPanelProps) {
         <section className="space-y-4">
           <h3 className="text-lg font-semibold">Demographic breakdown</h3>
           <div className="grid gap-4 md:grid-cols-2">
-            <div className="enterprise-card rounded-lg border border-border/50 bg-card p-5">
+            <div className="enterprise-card rounded-[2px] border-2 border-border bg-card p-5">
               <h4 className="text-sm font-medium text-muted-foreground mb-3">Gender</h4>
               <GenderDonutChart data={genderData} />
             </div>
-            <div className="enterprise-card rounded-lg border border-border/50 bg-card p-5">
+            <div className="enterprise-card rounded-[2px] border-2 border-border bg-card p-5">
               <h4 className="text-sm font-medium text-muted-foreground mb-3">Country</h4>
               <CountryHorizontalChart data={countryData} />
             </div>
-            <div className="enterprise-card rounded-lg border border-border/50 bg-card p-5 md:col-span-2">
+            <div className="enterprise-card rounded-[2px] border-2 border-border bg-card p-5 md:col-span-2">
               <h4 className="text-sm font-medium text-muted-foreground mb-3">Age</h4>
               <AgeOrderedChart data={ageData} />
             </div>
