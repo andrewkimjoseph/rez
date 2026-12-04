@@ -18,6 +18,7 @@ import {
   setOrganizationIdCookie,
   clearOrganizationIdCookie,
 } from "@/lib/auth-cookies";
+import { pathWithRedirect, redirectTargetFromSearch } from "@/lib/safe-redirect";
 import { auth } from "@/firebase/clientConfig";
 import { onAuthStateChanged } from "firebase/auth";
 
@@ -99,6 +100,11 @@ function handleLeadLinking(userId: string) {
   clearLeadCookie();
 }
 
+function getSafeRedirectTarget(): string | null {
+  if (typeof window === "undefined") return null;
+  return redirectTargetFromSearch(window.location.search);
+}
+
 function getCountryCodeFromLocale(): string | null {
   if (typeof window === "undefined") return null;
   const locale = navigator.language;
@@ -165,10 +171,11 @@ export function SignInPageClient() {
         const existing = await getTaskMasterFromFirestore(firebaseUser.uid);
         if (cancelled || signingInRef.current) return;
 
+        const redirectTarget = getSafeRedirectTarget();
         if (existing?.organizationId) {
           setOrganizationIdCookie(existing.organizationId);
           setTaskMasterUser(existing);
-          router.replace("/dashboard");
+          router.replace(redirectTarget ?? "/dashboard");
           return;
         }
 
@@ -176,7 +183,7 @@ export function SignInPageClient() {
         if (existing) {
           setTaskMasterUser(existing);
         }
-        router.replace("/organization-onboarding");
+        router.replace(pathWithRedirect("/organization-onboarding", redirectTarget));
       } catch {
         // Stay on sign-in; user can sign in manually
       }
@@ -215,10 +222,11 @@ export function SignInPageClient() {
           }
           setTaskMasterUser(existingTaskMaster);
           fetchTasksAndCompletions(true);
+          const redirectTarget = getSafeRedirectTarget();
           router.push(
             existingTaskMaster.organizationId
-              ? "/dashboard"
-              : "/organization-onboarding"
+              ? redirectTarget ?? "/dashboard"
+              : pathWithRedirect("/organization-onboarding", redirectTarget)
           );
           setTaskMasterId(user.uid);
           identifyTaskMaster({
@@ -275,7 +283,7 @@ export function SignInPageClient() {
         handleLeadLinking(user.uid);
       }
 
-      router.push("/organization-onboarding");
+      router.push(pathWithRedirect("/organization-onboarding", getSafeRedirectTarget()));
     } catch (err: unknown) {
       const authError = err as { code?: string; message?: string };
       signInWithGoogleFailed({

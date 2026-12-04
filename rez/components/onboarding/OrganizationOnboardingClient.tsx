@@ -30,6 +30,12 @@ import { ArrowPathIcon } from "@heroicons/react/24/outline";
 import { updateTaskMasterOrganizationId } from "@/firebase/firestore/services/updateTaskMasterOrganizationId";
 import { useAmplitudeEvents } from "@/hooks/use-amplitude-events";
 import { setOrganizationIdCookie } from "@/lib/auth-cookies";
+import { redirectTargetFromSearch } from "@/lib/safe-redirect";
+
+function getSafeRedirectTarget(): string | null {
+  if (typeof window === "undefined") return null;
+  return redirectTargetFromSearch(window.location.search);
+}
 
 const FormSchema = z.object({
   organizationName: z.string().min(2, {
@@ -108,7 +114,7 @@ export function OrganizationOnboardingClient() {
     toast.success("Organization created successfully!");
     setLoading(false);
     organizationOnboardingComplete();
-    router.push("/dashboard");
+    router.push(getSafeRedirectTarget() ?? "/dashboard");
   }
 
   return (
