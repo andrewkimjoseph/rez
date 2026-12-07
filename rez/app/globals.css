@@ -737,6 +737,11 @@
     box-shadow: var(--shadow-brutal);
     animation: slideInRight 0.3s cubic-bezier(0.16, 1, 0.3, 1);
   }
+
+  [data-sonner-toast][data-styled="true"] [data-close-button] {
+    border-radius: 2px;
+    border: 2px solid var(--border);
+  }
   
   [data-sonner-toast][data-swiping="true"] {
     transform: translateX(var(--swipe-amount));
