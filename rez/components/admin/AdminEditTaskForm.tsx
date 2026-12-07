@@ -424,20 +424,20 @@ export default function AdminEditTaskForm({
   return (
     <div className="rounded-[2px] border bg-card overflow-hidden">
         <Tabs defaultValue={defaultTab} className="w-full">
-          <TabsList className="w-full justify-start rounded-none border-0 border-b-2 border-border bg-transparent p-0 h-auto gap-0 shadow-none">
-            <TabsTrigger value="basic" className="rounded-none border-0 border-b-2 border-transparent data-[state=active]:border-[#5C29A3] data-[state=active]:bg-transparent data-[state=active]:shadow-none px-4 py-3 text-sm font-medium text-gray-500 data-[state=active]:text-[#5C29A3]">
+          <TabsList className="w-full justify-start rounded-none border-0 border-b-2 border-border bg-transparent px-2 py-2 h-auto gap-0 shadow-none">
+            <TabsTrigger value="basic" className="rounded-none border-0 border-b-2 border-transparent data-[state=active]:border-[#5C29A3] data-[state=active]:bg-transparent data-[state=active]:shadow-none h-auto px-4 py-2 text-sm font-medium text-gray-500 data-[state=active]:text-[#5C29A3]">
               <DocumentTextIcon className="w-4 h-4 mr-2" />
               Basic
             </TabsTrigger>
-            <TabsTrigger value="content" className="rounded-none border-0 border-b-2 border-transparent data-[state=active]:border-[#5C29A3] data-[state=active]:bg-transparent data-[state=active]:shadow-none px-4 py-3 text-sm font-medium text-gray-500 data-[state=active]:text-[#5C29A3]">
+            <TabsTrigger value="content" className="rounded-none border-0 border-b-2 border-transparent data-[state=active]:border-[#5C29A3] data-[state=active]:bg-transparent data-[state=active]:shadow-none h-auto px-4 py-2 text-sm font-medium text-gray-500 data-[state=active]:text-[#5C29A3]">
               <LinkIcon className="w-4 h-4 mr-2" />
               Content
             </TabsTrigger>
-            <TabsTrigger value="rewards" className="rounded-none border-0 border-b-2 border-transparent data-[state=active]:border-[#5C29A3] data-[state=active]:bg-transparent data-[state=active]:shadow-none px-4 py-3 text-sm font-medium text-gray-500 data-[state=active]:text-[#5C29A3]">
+            <TabsTrigger value="rewards" className="rounded-none border-0 border-b-2 border-transparent data-[state=active]:border-[#5C29A3] data-[state=active]:bg-transparent data-[state=active]:shadow-none h-auto px-4 py-2 text-sm font-medium text-gray-500 data-[state=active]:text-[#5C29A3]">
               <CurrencyDollarIcon className="w-4 h-4 mr-2" />
               Rewards
             </TabsTrigger>
-            <TabsTrigger value="settings" className="rounded-none border-0 border-b-2 border-transparent data-[state=active]:border-[#5C29A3] data-[state=active]:bg-transparent data-[state=active]:shadow-none px-4 py-3 text-sm font-medium text-gray-500 data-[state=active]:text-[#5C29A3]">
+            <TabsTrigger value="settings" className="rounded-none border-0 border-b-2 border-transparent data-[state=active]:border-[#5C29A3] data-[state=active]:bg-transparent data-[state=active]:shadow-none h-auto px-4 py-2 text-sm font-medium text-gray-500 data-[state=active]:text-[#5C29A3]">
               <CogIcon className="w-4 h-4 mr-2" />
               Settings
             </TabsTrigger>
